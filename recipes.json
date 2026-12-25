@@ -213,5 +213,224 @@
       "Délayez la pâte d'arachide dans une louche de bouillon chaud et versez-la dans la marmite.",
       "Laissez cuire à feu doux jusqu'à ce que le poulet et la patate douce soient tendres. Salez et servez."
     ]
+  },
+  {
+    "id": "poulet-yassa",
+    "name": "Poulet yassa",
+    "category": "Sénégalaise",
+    "ingredients": [
+      { "name": "poulet", "quantity": 1, "unit": "kg" },
+      { "name": "oignons", "quantity": 4, "unit": "pièces" },
+      { "name": "citron", "quantity": 2, "unit": "pièces" },
+      { "name": "moutarde", "quantity": 2, "unit": "c. à soupe" },
+      { "name": "huile", "quantity": 3, "unit": "c. à soupe" },
+      { "name": "bouillon", "quantity": 250, "unit": "ml" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 75,
+    "steps": [
+      "Mélangez le jus de citron, la moutarde et le sel. Enrobez le poulet et laissez mariner avec les oignons émincés pendant au moins 30 minutes.",
+      "Retirez le poulet et faites-le dorer dans une marmite avec l'huile.",
+      "Ajoutez les oignons et la marinade, puis versez le bouillon.",
+      "Couvrez et laissez mijoter jusqu'à ce que le poulet soit cuit et les oignons fondants. Servez avec du riz."
+    ]
+  },
+  {
+    "id": "mafe-boeuf",
+    "name": "Mafé au bœuf",
+    "category": "Ouest-africaine",
+    "ingredients": [
+      { "name": "bœuf", "quantity": 600, "unit": "g" },
+      { "name": "pâte d'arachide", "quantity": 200, "unit": "g" },
+      { "name": "patate douce", "quantity": 300, "unit": "g" },
+      { "name": "carottes", "quantity": 2, "unit": "pièces" },
+      { "name": "tomates", "quantity": 3, "unit": "pièces" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "bouillon", "quantity": 700, "unit": "ml" }
+    ],
+    "servings": 4,
+    "durationMinutes": 90,
+    "steps": [
+      "Coupez le bœuf en cubes et faites-le dorer dans une marmite.",
+      "Ajoutez l'oignon émincé et les tomates hachées, puis faites cuire quelques minutes.",
+      "Ajoutez les carottes et la patate douce en morceaux ainsi que le bouillon. Laissez mijoter 30 minutes.",
+      "Délayez la pâte d'arachide dans un peu de bouillon chaud, incorporez-la et poursuivez la cuisson jusqu'à ce que la viande soit tendre."
+    ]
+  },
+  {
+    "id": "ndole-crevettes",
+    "name": "Ndolé aux crevettes",
+    "category": "Camerounaise",
+    "ingredients": [
+      { "name": "feuilles de ndolé", "quantity": 600, "unit": "g" },
+      { "name": "crevettes décortiquées", "quantity": 350, "unit": "g" },
+      { "name": "pâte d'arachide", "quantity": 180, "unit": "g" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "ail", "quantity": 2, "unit": "gousses" },
+      { "name": "huile", "quantity": 3, "unit": "c. à soupe" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "steps": [
+      "Lavez les feuilles de ndolé et faites-les blanchir quelques minutes dans de l'eau bouillante, puis égouttez-les.",
+      "Faites revenir l'oignon et l'ail hachés dans l'huile.",
+      "Ajoutez les crevettes et faites-les cuire brièvement, puis incorporez les feuilles de ndolé.",
+      "Délayez la pâte d'arachide avec un peu d'eau, ajoutez-la à la préparation et laissez mijoter jusqu'à ce que la sauce soit onctueuse."
+    ]
+  },
+  {
+    "id": "alloco-oeufs",
+    "name": "Alloco et œufs",
+    "category": "Ouest-africaine",
+    "ingredients": [
+      { "name": "bananes plantain mûres", "quantity": 4, "unit": "pièces" },
+      { "name": "œufs", "quantity": 4, "unit": "pièces" },
+      { "name": "huile de friture", "quantity": 500, "unit": "ml" },
+      { "name": "tomate", "quantity": 1, "unit": "pièce" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "sel", "quantity": 1, "unit": "pincée" }
+    ],
+    "servings": 4,
+    "durationMinutes": 35,
+    "steps": [
+      "Épluchez les bananes plantain et coupez-les en rondelles ou en biais.",
+      "Faites chauffer l'huile et faites frire les morceaux par petites quantités jusqu'à ce qu'ils soient dorés. Égouttez-les.",
+      "Faites cuire les œufs dans une poêle selon votre préférence.",
+      "Servez les alloco avec les œufs, la tomate et l'oignon coupés en accompagnement."
+    ]
+  },
+  {
+    "id": "soupe-gombo-poisson",
+    "name": "Soupe de gombo au poisson",
+    "category": "Afrique centrale",
+    "ingredients": [
+      { "name": "poisson frais", "quantity": 600, "unit": "g" },
+      { "name": "gombos", "quantity": 300, "unit": "g" },
+      { "name": "tomates", "quantity": 2, "unit": "pièces" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "bouillon", "quantity": 800, "unit": "ml" },
+      { "name": "huile de palme", "quantity": 2, "unit": "c. à soupe" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "steps": [
+      "Nettoyez le poisson et coupez les gombos en fines rondelles.",
+      "Faites revenir l'oignon émincé dans l'huile de palme, puis ajoutez les tomates hachées.",
+      "Versez le bouillon et portez à frémissement. Ajoutez le poisson et faites cuire 10 minutes.",
+      "Ajoutez les gombos et le sel, puis laissez mijoter jusqu'à ce que le poisson soit cuit et la soupe légèrement épaissie."
+    ]
+  },
+  {
+    "id": "couscous-legumes",
+    "name": "Couscous aux légumes",
+    "category": "Maghrébine",
+    "ingredients": [
+      { "name": "semoule de couscous", "quantity": 300, "unit": "g" },
+      { "name": "pois chiches cuits", "quantity": 200, "unit": "g" },
+      { "name": "carottes", "quantity": 2, "unit": "pièces" },
+      { "name": "courgette", "quantity": 1, "unit": "pièce" },
+      { "name": "tomate", "quantity": 2, "unit": "pièces" },
+      { "name": "bouillon", "quantity": 500, "unit": "ml" },
+      { "name": "cumin", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "steps": [
+      "Coupez les carottes et la courgette en morceaux. Faites-les revenir dans une casserole avec le cumin.",
+      "Ajoutez les tomates hachées, les pois chiches et le bouillon. Laissez mijoter jusqu'à ce que les légumes soient tendres.",
+      "Versez la semoule dans un saladier et humidifiez-la avec un peu d'eau salée. Laissez gonfler selon les indications du paquet.",
+      "Égrenez la semoule à la fourchette et servez-la avec les légumes et leur bouillon."
+    ]
+  },
+  {
+    "id": "poulet-curry-coco",
+    "name": "Poulet au curry et lait de coco",
+    "category": "Internationale",
+    "ingredients": [
+      { "name": "poulet", "quantity": 600, "unit": "g" },
+      { "name": "lait de coco", "quantity": 400, "unit": "ml" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "tomates", "quantity": 2, "unit": "pièces" },
+      { "name": "curry", "quantity": 2, "unit": "c. à café" },
+      { "name": "huile", "quantity": 2, "unit": "c. à soupe" },
+      { "name": "riz", "quantity": 250, "unit": "g" }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "steps": [
+      "Coupez le poulet en morceaux et émincez l'oignon.",
+      "Faites revenir l'oignon dans l'huile, ajoutez le curry et le poulet, puis faites dorer.",
+      "Ajoutez les tomates coupées en dés et le lait de coco. Laissez mijoter 20 minutes.",
+      "Faites cuire le riz à part et servez-le avec le poulet en sauce."
+    ]
+  },
+  {
+    "id": "omelette-legumes",
+    "name": "Omelette aux légumes",
+    "category": "Internationale",
+    "ingredients": [
+      { "name": "œufs", "quantity": 6, "unit": "pièces" },
+      { "name": "poivron", "quantity": 1, "unit": "pièce" },
+      { "name": "tomate", "quantity": 1, "unit": "pièce" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "huile", "quantity": 1, "unit": "c. à soupe" },
+      { "name": "sel", "quantity": 1, "unit": "pincée" },
+      { "name": "poivre", "quantity": 1, "unit": "pincée" }
+    ],
+    "servings": 3,
+    "durationMinutes": 20,
+    "steps": [
+      "Émincez l'oignon et coupez le poivron et la tomate en petits dés.",
+      "Faites revenir les légumes dans une poêle avec l'huile jusqu'à ce qu'ils soient tendres.",
+      "Battez les œufs avec le sel et le poivre, puis versez-les sur les légumes.",
+      "Faites cuire à feu doux jusqu'à ce que l'omelette soit prise, puis pliez-la et servez."
+    ]
+  },
+  {
+    "id": "sauce-graine-poisson",
+    "name": "Sauce graine au poisson",
+    "category": "Afrique centrale",
+    "ingredients": [
+      { "name": "pulpe de noix de palme", "quantity": 500, "unit": "g" },
+      { "name": "poisson frais", "quantity": 700, "unit": "g" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "tomate", "quantity": 2, "unit": "pièces" },
+      { "name": "piment", "quantity": 1, "unit": "pièce" },
+      { "name": "eau", "quantity": 700, "unit": "ml" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 70,
+    "steps": [
+      "Délayez la pulpe de noix de palme dans l'eau chaude et filtrez pour obtenir le jus de cuisson.",
+      "Versez ce jus dans une marmite et faites-le réduire à feu moyen en remuant de temps en temps.",
+      "Ajoutez l'oignon et les tomates hachés, puis le poisson nettoyé et le piment.",
+      "Laissez mijoter jusqu'à ce que le poisson soit cuit et la sauce épaissie. Salez et servez avec du manioc ou du riz."
+    ]
+  },
+  {
+    "id": "spaghetti-bolognaise",
+    "name": "Spaghetti bolognaise",
+    "category": "Italienne",
+    "ingredients": [
+      { "name": "spaghetti", "quantity": 350, "unit": "g" },
+      { "name": "bœuf haché", "quantity": 400, "unit": "g" },
+      { "name": "tomates concassées", "quantity": 400, "unit": "g" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "ail", "quantity": 2, "unit": "gousses" },
+      { "name": "huile", "quantity": 1, "unit": "c. à soupe" },
+      { "name": "sel", "quantity": 1, "unit": "pincée" }
+    ],
+    "servings": 4,
+    "durationMinutes": 40,
+    "steps": [
+      "Faites cuire les spaghetti dans une grande casserole d'eau bouillante salée.",
+      "Faites revenir l'oignon et l'ail hachés dans l'huile, puis ajoutez le bœuf haché.",
+      "Lorsque la viande est dorée, ajoutez les tomates concassées et laissez mijoter 20 minutes.",
+      "Goûtez et rectifiez l'assaisonnement, puis servez la sauce sur les spaghetti égouttés."
+    ]
   }
 ]
