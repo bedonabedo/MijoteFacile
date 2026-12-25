@@ -11,10 +11,13 @@ const recipeCount = document.querySelector("#recipe-count");
 const popularTitle = document.querySelector("#popular-title");
 const emptyState = document.querySelector("#empty-state");
 const recipeDialog = document.querySelector("#recipe-dialog");
+const favoriteStatus = document.querySelector("#favorite-status");
 const initialRecipeCards = [...recipeGrid.children];
+const FAVORITES_STORAGE_KEY = "mijotefacile-favorites";
 let recipes = [];
 let hasSearched = false;
 let currentDialogRecipeId = null;
+let favoriteIds = new Set();
 
 const popularRecipeDetails = {
   riz: {
@@ -150,6 +153,64 @@ function createTextElement(tagName, className, text) {
   return element;
 }
 
+function createFavoriteButton(recipeId, recipeName) {
+  const button = createTextElement("button", "favorite-toggle", "♡");
+  button.type = "button";
+  button.dataset.favoriteToggle = recipeId;
+  button.setAttribute("aria-pressed", String(favoriteIds.has(recipeId)));
+  button.setAttribute(
+    "aria-label",
+    `${favoriteIds.has(recipeId) ? "Retirer" : "Ajouter"} ${recipeName} ${favoriteIds.has(recipeId) ? "des" : "aux"} favoris`
+  );
+  return button;
+}
+
+function updateFavoriteButtons() {
+  document.querySelectorAll("[data-favorite-toggle]").forEach((button) => {
+    const isFavorite = favoriteIds.has(button.dataset.favoriteToggle);
+    button.setAttribute("aria-pressed", String(isFavorite));
+    button.textContent = isFavorite ? "♥" : "♡";
+    button.setAttribute(
+      "aria-label",
+      `${isFavorite ? "Retirer" : "Ajouter"} cette recette ${isFavorite ? "des" : "aux"} favoris`
+    );
+  });
+}
+
+function loadFavoriteIds() {
+  try {
+    const saved = localStorage.getItem(FAVORITES_STORAGE_KEY);
+    if (saved === null) return;
+    const parsed = JSON.parse(saved);
+    if (!Array.isArray(parsed) || parsed.some((id) => typeof id !== "string")) {
+      throw new Error("Les favoris enregistrés n'ont pas le format attendu.");
+    }
+    favoriteIds = new Set(parsed);
+  } catch (error) {
+    favoriteStatus.textContent = "Les favoris enregistrés n'ont pas pu être lus.";
+    console.error("Lecture des favoris impossible :", error);
+  }
+}
+
+function toggleFavorite(recipeId) {
+  const nextFavorites = new Set(favoriteIds);
+  if (nextFavorites.has(recipeId)) nextFavorites.delete(recipeId);
+  else nextFavorites.add(recipeId);
+
+  try {
+    localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify([...nextFavorites]));
+    favoriteIds = nextFavorites;
+    updateFavoriteButtons();
+    favoriteStatus.textContent = favoriteIds.has(recipeId)
+      ? "Recette ajoutée aux favoris."
+      : "Recette retirée des favoris.";
+    window.dispatchEvent(new CustomEvent("mijotefacile:favorites-updated"));
+  } catch (error) {
+    favoriteStatus.textContent = "Impossible d'enregistrer ce favori dans le navigateur.";
+    console.error("Enregistrement du favori impossible :", error);
+  }
+}
+
 function selectedServings() {
   return Number(peopleSelect.value) || 2;
 }
@@ -198,6 +259,7 @@ function createRecipeCard(result) {
   photo.className = "recipe-photo result-photo";
   photo.append(createTextElement("span", "result-illustration", "🍲"));
   photo.append(createTextElement("span", "photo-tag", recipe.category));
+  photo.append(createFavoriteButton(recipe.id, recipe.name));
 
   const content = document.createElement("div");
   content.className = "recipe-content";
@@ -360,6 +422,9 @@ if (yearElement) {
   yearElement.textContent = String(new Date().getFullYear());
 }
 
+loadFavoriteIds();
+updateFavoriteButtons();
+
 ingredientPicker.addEventListener("click", (event) => {
   const chip = event.target.closest(".ingredient-chip");
   if (!chip) return;
@@ -402,6 +467,13 @@ function updateSearchOptions() {
 peopleSelect.addEventListener("change", updateSearchOptions);
 budgetInput.addEventListener("input", updateSearchOptions);
 recipeGrid.addEventListener("click", (event) => {
+  const favoriteButton = event.target.closest("[data-favorite-toggle]");
+  if (favoriteButton) {
+    event.preventDefault();
+    event.stopPropagation();
+    toggleFavorite(favoriteButton.dataset.favoriteToggle);
+    return;
+  }
   const button = event.target.closest("[data-open-recipe]");
   if (button) showRecipe(button.dataset.openRecipe);
 });

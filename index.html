@@ -3,9 +3,14 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Découvrez des idées de recettes selon vos ingrédients, votre budget et le nombre de personnes avec MijoteFacile.">
+    <meta name="description" content="Trouvez des recettes congolaises, africaines et internationales selon vos ingrédients, vos portions et votre budget avec MijoteFacile.">
     <meta name="theme-color" content="#f7f8f2">
-    <title>MijoteFacile — Vos ingrédients, nos idées de recettes</title>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MijoteFacile — Vos ingrédients, nos idées de recettes">
+    <meta property="og:description" content="Des idées de recettes adaptées à vos ingrédients, à votre budget et au nombre de personnes.">
+    <link rel="canonical" href="https://bedonabedo.github.io/MijoteFacile/">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>MijoteFacile — Recettes selon vos ingrédients et votre budget</title>
     <link rel="preconnect" href="https://images.unsplash.com">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/app.js" defer></script>
@@ -20,6 +25,7 @@
         <a class="nav-link active" href="#accueil">Accueil</a>
         <a class="nav-link" href="#recherche">Trouver une recette</a>
         <a class="nav-link" href="#populaires">Recettes populaires</a>
+        <a class="nav-link" href="favoris.html">Mes favoris</a>
       </nav>
       <a class="header-cta" href="#recherche">Cuisiner malin <span aria-hidden="true">↗</span></a>
     </header>
@@ -127,19 +133,19 @@
         </div>
         <div class="recipe-grid" id="recipe-grid">
           <article class="recipe-card" data-recipe="riz" data-ingredients="riz,oignon,carotte,poivron" data-price-per-person="1200">
-            <div class="recipe-photo"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Bol coloré de légumes frais et de riz" loading="lazy" decoding="async"><span class="photo-tag">Facile &amp; rapide</span></div>
+            <div class="recipe-photo"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Bol coloré de légumes frais et de riz" loading="lazy" decoding="async"><span class="photo-tag">Facile &amp; rapide</span><button class="favorite-toggle" type="button" data-favorite-toggle="riz-saute-legumes" aria-pressed="false" aria-label="Ajouter Riz sauté aux légumes aux favoris">♡</button></div>
             <div class="recipe-content"><p class="recipe-category">Le plat complet</p><h3>Riz sauté aux légumes</h3><div class="recipe-meta"><span><span aria-hidden="true">◷</span> 25 min</span><span><span aria-hidden="true">♧</span> 4 personnes</span><span class="difficulty"><span aria-hidden="true">●</span> Facile</span></div><button class="recipe-button" type="button" data-open-recipe="riz">Voir la recette <span aria-hidden="true">→</span></button></div>
           </article>
           <article class="recipe-card" data-recipe="pates" data-ingredients="pates,tomate,oignon" data-price-per-person="1500">
-            <div class="recipe-photo"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Assiette de pâtes fraîches servies avec des légumes" loading="lazy" decoding="async"><span class="photo-tag">Un classique</span></div>
+            <div class="recipe-photo"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Assiette de pâtes fraîches servies avec des légumes" loading="lazy" decoding="async"><span class="photo-tag">Un classique</span><button class="favorite-toggle" type="button" data-favorite-toggle="pates-tomate-maison" aria-pressed="false" aria-label="Ajouter Pâtes à la tomate maison aux favoris">♡</button></div>
             <div class="recipe-content"><p class="recipe-category">Le repas réconfortant</p><h3>Pâtes à la tomate maison</h3><div class="recipe-meta"><span><span aria-hidden="true">◷</span> 20 min</span><span><span aria-hidden="true">♧</span> 4 personnes</span><span class="difficulty"><span aria-hidden="true">●</span> Facile</span></div><button class="recipe-button" type="button" data-open-recipe="pates">Voir la recette <span aria-hidden="true">→</span></button></div>
           </article>
           <article class="recipe-card" data-recipe="omelette" data-ingredients="oeuf,tomate,oignon" data-price-per-person="800">
-            <div class="recipe-photo"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Omelette dorée accompagnée de légumes" loading="lazy" decoding="async"><span class="photo-tag">Petit budget</span></div>
+            <div class="recipe-photo"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Omelette dorée accompagnée de légumes" loading="lazy" decoding="async"><span class="photo-tag">Petit budget</span><button class="favorite-toggle" type="button" data-favorite-toggle="omelette-legumes" aria-pressed="false" aria-label="Ajouter Omelette tomate et oignon aux favoris">♡</button></div>
             <div class="recipe-content"><p class="recipe-category">Le dîner express</p><h3>Omelette tomate &amp; oignon</h3><div class="recipe-meta"><span><span aria-hidden="true">◷</span> 15 min</span><span><span aria-hidden="true">♧</span> 2 personnes</span><span class="difficulty"><span aria-hidden="true">●</span> Très facile</span></div><button class="recipe-button" type="button" data-open-recipe="omelette">Voir la recette <span aria-hidden="true">→</span></button></div>
           </article>
           <article class="recipe-card" data-recipe="salade" data-ingredients="avocat,tomate,oignon" data-price-per-person="1000">
-            <div class="recipe-photo"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Salade fraîche avec avocat et tomates" loading="lazy" decoding="async"><span class="photo-tag">Tout en fraîcheur</span></div>
+            <div class="recipe-photo"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Salade fraîche avec avocat et tomates" loading="lazy" decoding="async"><span class="photo-tag">Tout en fraîcheur</span><button class="favorite-toggle" type="button" data-favorite-toggle="salade-avocat" aria-pressed="false" aria-label="Ajouter Salade croquante à l'avocat aux favoris">♡</button></div>
             <div class="recipe-content"><p class="recipe-category">La pause fraîcheur</p><h3>Salade croquante à l'avocat</h3><div class="recipe-meta"><span><span aria-hidden="true">◷</span> 15 min</span><span><span aria-hidden="true">♧</span> 2 personnes</span><span class="difficulty"><span aria-hidden="true">●</span> Facile</span></div><button class="recipe-button" type="button" data-open-recipe="salade">Voir la recette <span aria-hidden="true">→</span></button></div>
           </article>
         </div>
@@ -148,13 +154,24 @@
           <p>Essayez un autre ingrédient ou augmentez votre budget.</p>
           <button class="secondary-button" id="reset-search" type="button">Voir toutes les recettes</button>
         </div>
+        <aside class="ad-placement" aria-label="Emplacement réservé à une publicité future">
+          <span>Espace publicitaire réservé — aucune publicité active</span>
+        </aside>
       </section>
     </main>
+
+    <p class="visually-hidden" id="favorite-status" role="status" aria-live="polite"></p>
 
     <footer class="site-footer">
       <div class="footer-main">
         <a class="brand footer-brand" href="#accueil"><span class="brand-mark" aria-hidden="true">m</span><span>Mijote<span class="brand-accent">Facile</span></span></a>
         <p>Des idées gourmandes, avec ce que vous avez sous la main.</p>
+        <a class="footer-top" href="favoris.html">Mes favoris</a>
+        <a class="footer-top" href="recettes.html">Toutes les recettes</a>
+        <a class="footer-top" href="a-propos.html">À propos</a>
+        <a class="footer-top" href="contact.html">Contact</a>
+        <a class="footer-top" href="confidentialite.html">Confidentialité</a>
+        <a class="footer-top" href="conditions.html">Conditions</a>
         <a class="footer-top" href="#accueil">Retour en haut ↑</a>
       </div>
       <div class="footer-bottom"><span>© <span id="current-year">2026</span> MijoteFacile</span><span>Imaginé pour cuisiner simplement, chaque jour.</span></div>

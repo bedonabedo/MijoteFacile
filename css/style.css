@@ -1,8 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-
 :root {
   color-scheme: light;
-  font-family: "DM Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: #23392c;
   background: #fff;
   font-synthesis: none;
@@ -18,7 +16,7 @@
   --muted: #748077;
   --line: #e9eee7;
   --cream: #f7f8f2;
-  --serif: "Manrope", system-ui, sans-serif;
+  --serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -108,6 +106,11 @@ h1 span { color: #d88d4b; }
 .recipe-photo img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .35s ease; }
 .recipe-card:hover .recipe-photo img { transform: scale(1.04); }
 .photo-tag { position: absolute; left: .75rem; top: .75rem; padding: .4rem .6rem; border: 1px solid rgba(255,255,255,.75); border-radius: 999px; background: rgba(255,255,255,.9); color: var(--green-dark); font-size: .67rem; font-weight: 700; }
+.favorite-toggle { position: absolute; top: .65rem; right: .65rem; width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.8); border-radius: 50%; background: rgba(255,255,255,.94); color: #647367; font-size: 1.4rem; line-height: 1; cursor: pointer; transition: background .2s ease, color .2s ease, transform .2s ease; }
+.favorite-toggle:hover { transform: scale(1.06); }
+.favorite-toggle[aria-pressed="true"] { color: #cf684d; }
+.favorite-toggle:disabled { cursor: not-allowed; opacity: .6; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
 .recipe-content { padding: 1rem 1rem 1.05rem; }
 .recipe-category { margin-bottom: .35rem; color: #9a805f; font-size: .68rem; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
 .recipe-content h3 { min-height: 2.8rem; margin-bottom: .8rem; color: var(--green-dark); font-size: 1.03rem; font-weight: 750; line-height: 1.35; letter-spacing: -.035em; }
@@ -139,6 +142,40 @@ h1 span { color: #d88d4b; }
 .empty-state p { margin-bottom: 1rem; color: var(--muted); font-size: .9rem; }
 .secondary-button { padding: .65rem 1rem; border: 1px solid #cad9c9; border-radius: 9px; background: #fff; color: var(--green); font-weight: 700; cursor: pointer; }
 .secondary-button:hover { background: var(--green-soft); }
+.favorites-page { min-height: calc(100vh - 190px); padding-top: 3.5rem; }
+.favorites-page .popular-heading h1 { margin: 0 0 .45rem; color: var(--green-dark); font-size: clamp(2.2rem, 4vw, 3.2rem); letter-spacing: -.06em; }
+.favorites-notice { margin: -1rem 0 1.25rem; color: #788579; font-size: .82rem; }
+.favorites-status { min-height: 1.2rem; color: #788579; font-size: .8rem; }
+.favorite-card-title { min-height: 3rem; margin-bottom: .75rem; color: var(--green-dark); font-family: var(--serif); font-size: 1.05rem; line-height: 1.4; }
+.favorite-actions { display: flex; align-items: center; justify-content: space-between; gap: .75rem; border-top: 1px solid #eff2ee; }
+.favorite-view-link { flex: 1; border-top: 0; }
+.favorite-remove { padding: .65rem .7rem; border: 1px solid #edd8d2; border-radius: 8px; background: #fff; color: #a64e3c; font-size: .75rem; font-weight: 700; cursor: pointer; }
+.favorite-remove:hover { background: #fcf1ee; }
+.button-link { display: inline-block; text-decoration: none; }
+.ad-placement { min-height: 60px; margin-top: 2rem; padding: 1.1rem; border: 1px dashed #dfe7dd; border-radius: 12px; color: #8a958b; font-size: .72rem; text-align: center; }
+.ad-placement span { display: inline-block; }
+.recipe-page { min-height: calc(100vh - 190px); padding: 3rem 1rem 5rem; background: var(--cream); }
+.recipe-article { width: min(100%, 760px); margin-inline: auto; padding: clamp(1.25rem, 5vw, 3rem); border: 1px solid var(--line); border-radius: 20px; background: #fff; box-shadow: 0 18px 55px rgba(39, 72, 47, .06); }
+.recipe-title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.recipe-title-row h1 { max-width: 18ch; margin-bottom: .8rem; font-size: clamp(2rem, 6vw, 3.2rem); }
+.recipe-title-row .favorite-toggle { position: static; flex: 0 0 auto; border-color: #e8eee6; box-shadow: 0 4px 14px rgba(35, 57, 44, .08); }
+.recipe-page-intro { color: var(--muted); line-height: 1.65; }
+.recipe-page-portions { display: flex; align-items: center; gap: .75rem; color: var(--green-dark); font-size: .88rem; font-weight: 700; }
+.recipe-page-portions input { width: 5rem; padding: .5rem; border: 1px solid #dfe7dd; border-radius: 8px; color: var(--ink); font: inherit; }
+.recipe-page-cost { display: inline-block; }
+.recipe-article h2 { margin: 2rem 0 .75rem; color: var(--green-dark); font-size: 1.35rem; letter-spacing: -.03em; }
+.recipe-page-list { padding-left: 1.4rem; color: #526157; line-height: 1.75; }
+.recipe-page-list li + li { margin-top: .35rem; }
+.recipe-back-link { margin: 2rem 0 0; font-size: .9rem; font-weight: 700; }
+.recipe-back-link a { color: var(--green); }
+.content-page { width: min(100% - 2rem, 760px); min-height: calc(100vh - 190px); margin: 0 auto; padding-block: 4rem 5rem; color: #526157; font-size: 1rem; line-height: 1.8; }
+.content-page h1, .content-page h2 { color: var(--green-dark); letter-spacing: -.04em; }
+.content-page h1 { margin-bottom: 1.5rem; font-size: clamp(2.3rem, 7vw, 3.8rem); }
+.content-page h2 { margin-top: 2rem; font-size: 1.3rem; }
+.content-page a { color: var(--green); font-weight: 700; }
+.content-page small { color: var(--muted); font-size: .78rem; }
+.primary-link { display: inline-block; padding: .8rem 1rem; border-radius: 9px; background: var(--green); color: #fff !important; text-decoration: none; }
+.primary-link:hover { background: var(--green-dark); }
 
 .site-footer { padding: 2.3rem max(calc((100vw - 1200px) / 2), 1.75rem) 1.2rem; background: #f5f7f1; }
 .footer-main { padding-bottom: 1.8rem; display: flex; align-items: center; gap: 1.25rem; }
