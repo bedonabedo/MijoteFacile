@@ -4,12 +4,36 @@
     "name": "Pondu au poulet",
     "category": "Congolaise",
     "ingredients": [
-      { "name": "feuilles de manioc pilées", "quantity": 800, "unit": "g" },
-      { "name": "poulet", "quantity": 500, "unit": "g" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "huile de palme", "quantity": 120, "unit": "ml" },
-      { "name": "ail", "quantity": 2, "unit": "gousses" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "feuilles de manioc pilées",
+        "quantity": 800,
+        "unit": "g"
+      },
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "huile de palme",
+        "quantity": 120,
+        "unit": "ml"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 90,
@@ -26,13 +50,41 @@
     "name": "Poulet à la moambe",
     "category": "Congolaise",
     "ingredients": [
-      { "name": "poulet", "quantity": 1, "unit": "kg" },
-      { "name": "pâte d'arachide", "quantity": 250, "unit": "g" },
-      { "name": "tomates", "quantity": 3, "unit": "pièces" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "ail", "quantity": 2, "unit": "gousses" },
-      { "name": "huile", "quantity": 2, "unit": "c. à soupe" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "poulet",
+        "quantity": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "pâte d'arachide",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 75,
@@ -49,13 +101,41 @@
     "name": "Liboke de poisson",
     "category": "Congolaise",
     "ingredients": [
-      { "name": "poisson frais", "quantity": 800, "unit": "g" },
-      { "name": "tomates", "quantity": 2, "unit": "pièces" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "poivron", "quantity": 1, "unit": "pièce" },
-      { "name": "piment", "quantity": 1, "unit": "pièce" },
-      { "name": "feuilles de bananier", "quantity": 4, "unit": "pièces" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "poisson frais",
+        "quantity": 800,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "poivron",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "feuilles de bananier",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 55,
@@ -72,12 +152,36 @@
     "name": "Fumbwa aux arachides",
     "category": "Congolaise",
     "ingredients": [
-      { "name": "feuilles de fumbwa", "quantity": 700, "unit": "g" },
-      { "name": "pâte d'arachide", "quantity": 200, "unit": "g" },
-      { "name": "poisson fumé", "quantity": 250, "unit": "g" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "huile de palme", "quantity": 80, "unit": "ml" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "feuilles de fumbwa",
+        "quantity": 700,
+        "unit": "g"
+      },
+      {
+        "name": "pâte d'arachide",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "poisson fumé",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "huile de palme",
+        "quantity": 80,
+        "unit": "ml"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 60,
@@ -94,12 +198,36 @@
     "name": "Makayabu au pondu",
     "category": "Congolaise",
     "ingredients": [
-      { "name": "poisson salé", "quantity": 500, "unit": "g" },
-      { "name": "feuilles de manioc pilées", "quantity": 700, "unit": "g" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "huile de palme", "quantity": 100, "unit": "ml" },
-      { "name": "ail", "quantity": 2, "unit": "gousses" },
-      { "name": "piment", "quantity": 1, "unit": "pièce" }
+      {
+        "name": "poisson salé",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "feuilles de manioc pilées",
+        "quantity": 700,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "huile de palme",
+        "quantity": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "pièce"
+      }
     ],
     "servings": 4,
     "durationMinutes": 85,
@@ -116,13 +244,41 @@
     "name": "Riz jollof",
     "category": "Ouest-africaine",
     "ingredients": [
-      { "name": "riz", "quantity": 300, "unit": "g" },
-      { "name": "tomates", "quantity": 4, "unit": "pièces" },
-      { "name": "poivron rouge", "quantity": 1, "unit": "pièce" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "concentré de tomate", "quantity": 2, "unit": "c. à soupe" },
-      { "name": "huile", "quantity": 3, "unit": "c. à soupe" },
-      { "name": "bouillon", "quantity": 600, "unit": "ml" }
+      {
+        "name": "riz",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron rouge",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "concentré de tomate",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "huile",
+        "quantity": 3,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      }
     ],
     "servings": 4,
     "durationMinutes": 50,
@@ -139,13 +295,41 @@
     "name": "Tilapia braisé aux épices",
     "category": "Congolaise",
     "ingredients": [
-      { "name": "tilapia", "quantity": 2, "unit": "poissons" },
-      { "name": "citron", "quantity": 1, "unit": "pièce" },
-      { "name": "ail", "quantity": 3, "unit": "gousses" },
-      { "name": "gingembre", "quantity": 15, "unit": "g" },
-      { "name": "piment", "quantity": 1, "unit": "pièce" },
-      { "name": "huile", "quantity": 2, "unit": "c. à soupe" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "tilapia",
+        "quantity": 2,
+        "unit": "poissons"
+      },
+      {
+        "name": "citron",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 3,
+        "unit": "gousses"
+      },
+      {
+        "name": "gingembre",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 45,
@@ -162,12 +346,36 @@
     "name": "Haricots rouges et bananes plantain",
     "category": "Congolaise",
     "ingredients": [
-      { "name": "haricots rouges secs", "quantity": 300, "unit": "g" },
-      { "name": "bananes plantain", "quantity": 2, "unit": "pièces" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "tomate", "quantity": 2, "unit": "pièces" },
-      { "name": "huile de palme", "quantity": 60, "unit": "ml" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "haricots rouges secs",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "bananes plantain",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "tomate",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "huile de palme",
+        "quantity": 60,
+        "unit": "ml"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 75,
@@ -184,12 +392,36 @@
     "name": "Saka-saka au poisson fumé",
     "category": "Congolaise",
     "ingredients": [
-      { "name": "saka-saka (feuilles de manioc)", "quantity": 800, "unit": "g" },
-      { "name": "poisson fumé", "quantity": 300, "unit": "g" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "huile de palme", "quantity": 100, "unit": "ml" },
-      { "name": "ail", "quantity": 2, "unit": "gousses" },
-      { "name": "piment", "quantity": 1, "unit": "pièce" }
+      {
+        "name": "saka-saka (feuilles de manioc)",
+        "quantity": 800,
+        "unit": "g"
+      },
+      {
+        "name": "poisson fumé",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "huile de palme",
+        "quantity": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "pièce"
+      }
     ],
     "servings": 4,
     "durationMinutes": 80,
@@ -206,13 +438,41 @@
     "name": "Soupe d'arachide au poulet",
     "category": "Afrique centrale",
     "ingredients": [
-      { "name": "poulet", "quantity": 600, "unit": "g" },
-      { "name": "pâte d'arachide", "quantity": 180, "unit": "g" },
-      { "name": "tomates", "quantity": 3, "unit": "pièces" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "patate douce", "quantity": 300, "unit": "g" },
-      { "name": "bouillon", "quantity": 800, "unit": "ml" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "poulet",
+        "quantity": 600,
+        "unit": "g"
+      },
+      {
+        "name": "pâte d'arachide",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "patate douce",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 65,
@@ -229,13 +489,41 @@
     "name": "Poulet yassa",
     "category": "Sénégalaise",
     "ingredients": [
-      { "name": "poulet", "quantity": 1, "unit": "kg" },
-      { "name": "oignons", "quantity": 4, "unit": "pièces" },
-      { "name": "citron", "quantity": 2, "unit": "pièces" },
-      { "name": "moutarde", "quantity": 2, "unit": "c. à soupe" },
-      { "name": "huile", "quantity": 3, "unit": "c. à soupe" },
-      { "name": "bouillon", "quantity": 250, "unit": "ml" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "poulet",
+        "quantity": 1,
+        "unit": "kg"
+      },
+      {
+        "name": "oignons",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "citron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "moutarde",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "huile",
+        "quantity": 3,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 250,
+        "unit": "ml"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 75,
@@ -252,13 +540,41 @@
     "name": "Mafé au bœuf",
     "category": "Ouest-africaine",
     "ingredients": [
-      { "name": "bœuf", "quantity": 600, "unit": "g" },
-      { "name": "pâte d'arachide", "quantity": 200, "unit": "g" },
-      { "name": "patate douce", "quantity": 300, "unit": "g" },
-      { "name": "carottes", "quantity": 2, "unit": "pièces" },
-      { "name": "tomates", "quantity": 3, "unit": "pièces" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "bouillon", "quantity": 700, "unit": "ml" }
+      {
+        "name": "bœuf",
+        "quantity": 600,
+        "unit": "g"
+      },
+      {
+        "name": "pâte d'arachide",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "patate douce",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "carottes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 700,
+        "unit": "ml"
+      }
     ],
     "servings": 4,
     "durationMinutes": 90,
@@ -275,13 +591,41 @@
     "name": "Ndolé aux crevettes",
     "category": "Camerounaise",
     "ingredients": [
-      { "name": "feuilles de ndolé", "quantity": 600, "unit": "g" },
-      { "name": "crevettes décortiquées", "quantity": 350, "unit": "g" },
-      { "name": "pâte d'arachide", "quantity": 180, "unit": "g" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "ail", "quantity": 2, "unit": "gousses" },
-      { "name": "huile", "quantity": 3, "unit": "c. à soupe" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "feuilles de ndolé",
+        "quantity": 600,
+        "unit": "g"
+      },
+      {
+        "name": "crevettes décortiquées",
+        "quantity": 350,
+        "unit": "g"
+      },
+      {
+        "name": "pâte d'arachide",
+        "quantity": 180,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 3,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 60,
@@ -298,12 +642,36 @@
     "name": "Alloco et œufs",
     "category": "Ouest-africaine",
     "ingredients": [
-      { "name": "bananes plantain mûres", "quantity": 4, "unit": "pièces" },
-      { "name": "œufs", "quantity": 4, "unit": "pièces" },
-      { "name": "huile de friture", "quantity": 500, "unit": "ml" },
-      { "name": "tomate", "quantity": 1, "unit": "pièce" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "sel", "quantity": 1, "unit": "pincée" }
+      {
+        "name": "bananes plantain mûres",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "œufs",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "huile de friture",
+        "quantity": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "tomate",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "pincée"
+      }
     ],
     "servings": 4,
     "durationMinutes": 35,
@@ -320,13 +688,41 @@
     "name": "Soupe de gombo au poisson",
     "category": "Afrique centrale",
     "ingredients": [
-      { "name": "poisson frais", "quantity": 600, "unit": "g" },
-      { "name": "gombos", "quantity": 300, "unit": "g" },
-      { "name": "tomates", "quantity": 2, "unit": "pièces" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "bouillon", "quantity": 800, "unit": "ml" },
-      { "name": "huile de palme", "quantity": 2, "unit": "c. à soupe" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "poisson frais",
+        "quantity": 600,
+        "unit": "g"
+      },
+      {
+        "name": "gombos",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 800,
+        "unit": "ml"
+      },
+      {
+        "name": "huile de palme",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 45,
@@ -343,13 +739,41 @@
     "name": "Couscous aux légumes",
     "category": "Maghrébine",
     "ingredients": [
-      { "name": "semoule de couscous", "quantity": 300, "unit": "g" },
-      { "name": "pois chiches cuits", "quantity": 200, "unit": "g" },
-      { "name": "carottes", "quantity": 2, "unit": "pièces" },
-      { "name": "courgette", "quantity": 1, "unit": "pièce" },
-      { "name": "tomate", "quantity": 2, "unit": "pièces" },
-      { "name": "bouillon", "quantity": 500, "unit": "ml" },
-      { "name": "cumin", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "semoule de couscous",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "pois chiches cuits",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "carottes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "courgette",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "tomate",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 500,
+        "unit": "ml"
+      },
+      {
+        "name": "cumin",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 45,
@@ -366,13 +790,41 @@
     "name": "Poulet au curry et lait de coco",
     "category": "Internationale",
     "ingredients": [
-      { "name": "poulet", "quantity": 600, "unit": "g" },
-      { "name": "lait de coco", "quantity": 400, "unit": "ml" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "tomates", "quantity": 2, "unit": "pièces" },
-      { "name": "curry", "quantity": 2, "unit": "c. à café" },
-      { "name": "huile", "quantity": 2, "unit": "c. à soupe" },
-      { "name": "riz", "quantity": 250, "unit": "g" }
+      {
+        "name": "poulet",
+        "quantity": 600,
+        "unit": "g"
+      },
+      {
+        "name": "lait de coco",
+        "quantity": 400,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "tomates",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "curry",
+        "quantity": 2,
+        "unit": "c. à café"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "riz",
+        "quantity": 250,
+        "unit": "g"
+      }
     ],
     "servings": 4,
     "durationMinutes": 45,
@@ -389,13 +841,41 @@
     "name": "Omelette aux légumes",
     "category": "Internationale",
     "ingredients": [
-      { "name": "œufs", "quantity": 6, "unit": "pièces" },
-      { "name": "poivron", "quantity": 1, "unit": "pièce" },
-      { "name": "tomate", "quantity": 1, "unit": "pièce" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "huile", "quantity": 1, "unit": "c. à soupe" },
-      { "name": "sel", "quantity": 1, "unit": "pincée" },
-      { "name": "poivre", "quantity": 1, "unit": "pincée" }
+      {
+        "name": "œufs",
+        "quantity": 6,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "tomate",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "huile",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "pincée"
+      },
+      {
+        "name": "poivre",
+        "quantity": 1,
+        "unit": "pincée"
+      }
     ],
     "servings": 3,
     "durationMinutes": 20,
@@ -412,13 +892,41 @@
     "name": "Sauce graine au poisson",
     "category": "Afrique centrale",
     "ingredients": [
-      { "name": "pulpe de noix de palme", "quantity": 500, "unit": "g" },
-      { "name": "poisson frais", "quantity": 700, "unit": "g" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "tomate", "quantity": 2, "unit": "pièces" },
-      { "name": "piment", "quantity": 1, "unit": "pièce" },
-      { "name": "eau", "quantity": 700, "unit": "ml" },
-      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+      {
+        "name": "pulpe de noix de palme",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "poisson frais",
+        "quantity": 700,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "tomate",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "eau",
+        "quantity": 700,
+        "unit": "ml"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
     ],
     "servings": 4,
     "durationMinutes": 70,
@@ -435,13 +943,41 @@
     "name": "Spaghetti bolognaise",
     "category": "Italienne",
     "ingredients": [
-      { "name": "spaghetti", "quantity": 350, "unit": "g" },
-      { "name": "bœuf haché", "quantity": 400, "unit": "g" },
-      { "name": "tomates concassées", "quantity": 400, "unit": "g" },
-      { "name": "oignon", "quantity": 1, "unit": "pièce" },
-      { "name": "ail", "quantity": 2, "unit": "gousses" },
-      { "name": "huile", "quantity": 1, "unit": "c. à soupe" },
-      { "name": "sel", "quantity": 1, "unit": "pincée" }
+      {
+        "name": "spaghetti",
+        "quantity": 350,
+        "unit": "g"
+      },
+      {
+        "name": "bœuf haché",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "tomates concassées",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "pincée"
+      }
     ],
     "servings": 4,
     "durationMinutes": 40,
@@ -451,6 +987,4256 @@
       "Faites revenir l'oignon et l'ail hachés dans l'huile, puis ajoutez le bœuf haché.",
       "Lorsque la viande est dorée, ajoutez les tomates concassées et laissez mijoter 20 minutes.",
       "Goûtez et rectifiez l'assaisonnement, puis servez la sauce sur les spaghetti égouttés."
+    ]
+  },
+  {
+    "id": "riz-saute-legumes",
+    "name": "Riz sauté aux légumes",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "riz",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "carotte",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "petits pois",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 25,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Faites cuire le riz à l’avance dans de l’eau salée, puis laissez-le refroidir légèrement.",
+      "Faites revenir l’oignon et l’ail dans l’huile; ajoutez la carotte, le poivron et les petits pois.",
+      "Ajoutez le riz cuit et faites sauter quelques minutes. Pour la version aux œufs, brouillez-les d’abord dans la poêle et réservez-les.",
+      "Salez, mélangez et servez chaud."
+    ]
+  },
+  {
+    "id": "pates-tomate-maison",
+    "name": "Pâtes à la tomate maison",
+    "category": "Internationale",
+    "ingredients": [
+      {
+        "name": "pâtes",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "concentré de tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "basilic",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 25,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Faites cuire les pâtes dans de l’eau bouillante salée, puis égouttez-les.",
+      "Faites revenir l’oignon et l’ail dans l’huile. Ajoutez les tomates et le concentré délayé dans un peu d’eau.",
+      "Laissez mijoter jusqu’à ce que les tomates soient fondantes, puis ajoutez le basilic.",
+      "Mélangez avec les pâtes et servez chaud."
+    ]
+  },
+  {
+    "id": "salade-avocat",
+    "name": "Salade croquante à l’avocat",
+    "category": "Internationale",
+    "ingredients": [
+      {
+        "name": "avocat",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "laitue",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "citron",
+        "quantity": 2,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 15,
+    "estimatedCostFcfa": 4000,
+    "steps": [
+      "Lavez et préparez les légumes, les herbes et les agrumes.",
+      "Faites gonfler la semoule à l’eau chaude si la recette en contient; sinon, coupez les légumes en morceaux ou petits dés.",
+      "Mélangez délicatement les ingrédients avec le jus de citron et l’assaisonnement.",
+      "Servez frais sans attendre."
+    ]
+  },
+  {
+    "id": "fufu-manioc",
+    "name": "Fufu de manioc",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "farine de manioc",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "eau",
+        "quantity": 800,
+        "unit": "ml"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 35,
+    "estimatedCostFcfa": 2500,
+    "steps": [
+      "Délayez progressivement la farine de manioc dans une partie de l’eau froide pour éviter les grumeaux.",
+      "Portez le reste de l’eau à ébullition, puis versez-y la préparation en remuant continuellement.",
+      "Travaillez à feu doux avec une spatule jusqu’à obtenir une pâte lisse, épaisse et homogène.",
+      "Formez des portions et servez chaud avec une sauce ou un ragoût."
+    ]
+  },
+  {
+    "id": "chikwangue-maison",
+    "name": "Chikwangue maison",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "pâte de manioc fermentée",
+        "quantity": 800,
+        "unit": "g"
+      },
+      {
+        "name": "feuilles de bananier",
+        "quantity": 4,
+        "unit": "feuilles"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 90,
+    "estimatedCostFcfa": 3000,
+    "steps": [
+      "Assouplissez la pâte fermentée et répartissez-la en portions régulières.",
+      "Enveloppez chaque portion soigneusement dans des feuilles de bananier propres.",
+      "Faites cuire les paquets dans une marmite d’eau frémissante ou à la vapeur jusqu’à ce que la pâte soit ferme et cuite à cœur.",
+      "Laissez tiédir avant de déballer et de servir en accompagnement."
+    ]
+  },
+  {
+    "id": "pondu-crevettes",
+    "name": "Pondu aux crevettes",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "feuilles de manioc pilées",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "crevettes",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "huile de palme",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 70,
+    "estimatedCostFcfa": 8500,
+    "steps": [
+      "Faites cuire les feuilles de manioc pilées dans un peu d’eau jusqu’à ce qu’elles soient tendres.",
+      "Faites revenir l’oignon, l’ail et la tomate dans l’huile de palme, puis ajoutez le piment selon votre goût.",
+      "Incorporez les feuilles cuites et laissez mijoter doucement en remuant régulièrement.",
+      "Ajoutez les crevettes en fin de cuisson et poursuivez jusqu’à ce qu’elles soient juste cuites. Salez et servez."
+    ]
+  },
+  {
+    "id": "poulet-braise-congolais",
+    "name": "Poulet braisé à la congolaise",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "citron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "paprika",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 7500,
+    "steps": [
+      "Mélangez le citron, le paprika, le piment, l’ail, l’oignon, l’huile et le sel.",
+      "Enduisez le poulet de cette marinade et laissez reposer au frais si possible.",
+      "Faites griller au barbecue ou au four chaud en retournant régulièrement jusqu’à cuisson complète à cœur.",
+      "Servez chaud avec un accompagnement de votre choix."
+    ]
+  },
+  {
+    "id": "brochettes-boeuf-gingembre",
+    "name": "Brochettes de bœuf au gingembre",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "bœuf",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "gingembre",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "poivron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "citron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 40,
+    "estimatedCostFcfa": 9000,
+    "steps": [
+      "Coupez la viande en cubes et mélangez-la avec le gingembre, le citron, l’ail, l’huile et le sel.",
+      "Alternez les morceaux de viande, de poivron et d’oignon sur des brochettes.",
+      "Faites griller en tournant les brochettes jusqu’à cuisson à votre goût.",
+      "Servez immédiatement avec un accompagnement."
+    ]
+  },
+  {
+    "id": "poisson-braise-tomate",
+    "name": "Poisson braisé à la tomate",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "poisson entier",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "citron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 50,
+    "estimatedCostFcfa": 8500,
+    "steps": [
+      "Nettoyez le poisson, entaillez sa peau et assaisonnez-le de citron, d’ail, de piment et de sel.",
+      "Faites griller le poisson à chaleur moyenne en le retournant délicatement jusqu’à cuisson complète.",
+      "Préparez l’accompagnement indiqué (attiéké ou sauce tomate) pendant la cuisson.",
+      "Servez chaud avec l’accompagnement."
+    ]
+  },
+  {
+    "id": "banane-plantain-bouillie",
+    "name": "Bananes plantain bouillies",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "bananes plantain",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "eau",
+        "quantity": 600,
+        "unit": "ml"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 30,
+    "estimatedCostFcfa": 2500,
+    "steps": [
+      "Épluchez les bananes plantain et coupez-les en gros morceaux.",
+      "Plongez-les dans une casserole d’eau frémissante et faites cuire jusqu’à ce qu’elles soient tendres à la pointe d’un couteau.",
+      "Égouttez soigneusement les morceaux.",
+      "Servez chaud en accompagnement d’une sauce ou d’un plat en ragoût."
+    ]
+  },
+  {
+    "id": "mikate-beignets",
+    "name": "Mikate (beignets congolais)",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "farine de blé",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "levure boulangère",
+        "quantity": 7,
+        "unit": "g"
+      },
+      {
+        "name": "sucre",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "eau tiède",
+        "quantity": 300,
+        "unit": "ml"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 3500,
+    "steps": [
+      "Préparez la pâte ou la farce avec les ingrédients de la recette; ajoutez un peu d’eau seulement si nécessaire.",
+      "Formez de petites portions régulières avec les mains ou deux cuillères.",
+      "Faites frire par petites quantités dans une huile chaude jusqu’à ce qu’elles soient dorées et cuites à cœur.",
+      "Égouttez sur du papier absorbant et servez chaud."
+    ]
+  },
+  {
+    "id": "saka-saka-arachide",
+    "name": "Saka-saka à la sauce d’arachide",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "feuilles de manioc",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "pâte d’arachide",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "poisson fumé",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "huile de palme",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 75,
+    "estimatedCostFcfa": 7000,
+    "steps": [
+      "Faites cuire les feuilles vertes dans un peu d’eau jusqu’à ce qu’elles soient tendres; égouttez si nécessaire.",
+      "Faites revenir l’oignon, l’ail et la tomate dans l’huile, puis ajoutez le poisson fumé lorsqu’il est prévu.",
+      "Délayez la pâte d’arachide dans le bouillon chaud et incorporez-la aux feuilles.",
+      "Laissez mijoter doucement jusqu’à obtenir une sauce onctueuse, puis salez et servez."
+    ]
+  },
+  {
+    "id": "tilapia-sauce-tomate",
+    "name": "Tilapia en sauce tomate",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "tilapia",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 8000,
+    "steps": [
+      "Assaisonnez le poisson et faites-le dorer dans un peu d’huile, puis réservez-le.",
+      "Faites revenir l’oignon et l’ail, ajoutez la tomate, le poivron et le bouillon.",
+      "Remettez le poisson dans la sauce et laissez mijoter doucement sans le casser.",
+      "Vérifiez que le poisson est cuit, rectifiez le sel et servez."
+    ]
+  },
+  {
+    "id": "poulet-gingembre",
+    "name": "Poulet mijoté au gingembre",
+    "category": "Afrique centrale",
+    "ingredients": [
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "gingembre",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 65,
+    "estimatedCostFcfa": 8000,
+    "steps": [
+      "Faites dorer les morceaux de poulet dans l’huile, puis réservez-les.",
+      "Faites revenir l’oignon et l’ail; ajoutez les tomates, le poivron ou le curry selon la recette.",
+      "Versez le bouillon ou le lait de coco, remettez le poulet et couvrez.",
+      "Laissez mijoter jusqu’à cuisson complète et viande tendre, puis servez avec du riz ou du manioc."
+    ]
+  },
+  {
+    "id": "riz-arachide-poulet",
+    "name": "Riz à l’arachide et au poulet",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "riz",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "pâte d’arachide",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 7500,
+    "steps": [
+      "Faites dorer les morceaux de poulet avec l’oignon et l’ail, puis ajoutez le bouillon et faites cuire jusqu’à tendreté.",
+      "Délayez la pâte d’arachide dans un peu de bouillon chaud et incorporez-la dans la casserole.",
+      "Ajoutez le riz rincé et assez de bouillon pour le cuire; couvrez et faites cuire à feu doux.",
+      "Remettez le poulet sur le riz en fin de cuisson et servez chaud."
+    ]
+  },
+  {
+    "id": "soupe-legumes-manioc",
+    "name": "Soupe de légumes et manioc",
+    "category": "Afrique centrale",
+    "ingredients": [
+      {
+        "name": "manioc",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "carotte",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "chou",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Épluchez et coupez les légumes en morceaux de taille régulière.",
+      "Faites revenir l’oignon et l’ail dans l’huile, puis ajoutez la tomate et le bouillon.",
+      "Ajoutez les légumes les plus fermes en premier et faites mijoter; ajoutez les feuilles ou le chou plus tard.",
+      "Poursuivez jusqu’à cuisson complète, salez et servez la soupe bien chaude."
+    ]
+  },
+  {
+    "id": "haricots-mais",
+    "name": "Haricots rouges au maïs",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "haricots rouges secs",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "maïs doux",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Faites tremper et cuire les légumineuses sèches jusqu’à tendreté; égouttez-les si nécessaire.",
+      "Faites revenir l’oignon et l’ail dans l’huile, puis ajoutez tomate et épices.",
+      "Ajoutez les légumineuses cuites, le maïs ou les légumes prévus et un peu de bouillon ou d’eau.",
+      "Laissez mijoter jusqu’à ce que la sauce épaississe, salez et servez chaud."
+    ]
+  },
+  {
+    "id": "aubergine-arachide",
+    "name": "Aubergines à l’arachide",
+    "category": "Afrique centrale",
+    "ingredients": [
+      {
+        "name": "aubergines",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "pâte d’arachide",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Faites revenir l’oignon, l’ail et la tomate dans l’huile, puis ajoutez les légumes ou les œufs selon la recette.",
+      "Délayez la pâte d’arachide dans le bouillon chaud pour obtenir une sauce fluide.",
+      "Versez la sauce dans la casserole et laissez mijoter doucement jusqu’à ce que les ingrédients soient tendres.",
+      "Rectifiez le sel et servez chaud avec du riz ou un autre accompagnement."
+    ]
+  },
+  {
+    "id": "beignets-manioc",
+    "name": "Beignets de manioc",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "manioc râpé",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "farine de maïs",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "huile de friture",
+        "quantity": 700,
+        "unit": "ml"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 3500,
+    "steps": [
+      "Préparez la pâte ou la farce avec les ingrédients de la recette; ajoutez un peu d’eau seulement si nécessaire.",
+      "Formez de petites portions régulières avec les mains ou deux cuillères.",
+      "Faites frire par petites quantités dans une huile chaude jusqu’à ce qu’elles soient dorées et cuites à cœur.",
+      "Égouttez sur du papier absorbant et servez chaud."
+    ]
+  },
+  {
+    "id": "boeuf-chou",
+    "name": "Bœuf mijoté au chou",
+    "category": "Afrique centrale",
+    "ingredients": [
+      {
+        "name": "bœuf",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "chou",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 75,
+    "estimatedCostFcfa": 8500,
+    "steps": [
+      "Faites dorer les morceaux de bœuf dans l’huile chaude, puis réservez-les.",
+      "Faites revenir l’oignon et l’ail; ajoutez les tomates et le bouillon.",
+      "Remettez le bœuf, couvrez et laissez mijoter jusqu’à ce qu’il commence à devenir tendre.",
+      "Ajoutez le chou lorsqu’il est prévu et poursuivez la cuisson jusqu’à tendreté. Salez et servez."
+    ]
+  },
+  {
+    "id": "epinards-arachide",
+    "name": "Épinards à l’arachide",
+    "category": "Afrique centrale",
+    "ingredients": [
+      {
+        "name": "épinards",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "pâte d’arachide",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 40,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Faites cuire les feuilles vertes dans un peu d’eau jusqu’à ce qu’elles soient tendres; égouttez si nécessaire.",
+      "Faites revenir l’oignon, l’ail et la tomate dans l’huile, puis ajoutez le poisson fumé lorsqu’il est prévu.",
+      "Délayez la pâte d’arachide dans le bouillon chaud et incorporez-la aux feuilles.",
+      "Laissez mijoter doucement jusqu’à obtenir une sauce onctueuse, puis salez et servez."
+    ]
+  },
+  {
+    "id": "poulet-sauce-tomate",
+    "name": "Poulet en sauce tomate",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 7500,
+    "steps": [
+      "Faites dorer les morceaux de poulet dans l’huile, puis réservez-les.",
+      "Faites revenir l’oignon et l’ail; ajoutez les tomates, le poivron ou le curry selon la recette.",
+      "Versez le bouillon ou le lait de coco, remettez le poulet et couvrez.",
+      "Laissez mijoter jusqu’à cuisson complète et viande tendre, puis servez avec du riz ou du manioc."
+    ]
+  },
+  {
+    "id": "manioc-poisson-fume",
+    "name": "Manioc au poisson fumé",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "manioc",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "poisson fumé",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 6500,
+    "steps": [
+      "Faites cuire le manioc ou le plantain dans l’eau jusqu’à ce qu’il soit tendre, lorsqu’il est prévu.",
+      "Faites revenir l’oignon et l’ail dans l’huile, puis ajoutez la tomate et le poisson fumé émietté.",
+      "Ajoutez le bouillon et laissez mijoter jusqu’à ce que la sauce soit parfumée.",
+      "Servez le poisson fumé en sauce avec le manioc, le plantain ou le riz de la recette."
+    ]
+  },
+  {
+    "id": "plantain-poisson-fume",
+    "name": "Plantain au poisson fumé",
+    "category": "Afrique centrale",
+    "ingredients": [
+      {
+        "name": "bananes plantain",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "poisson fumé",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 50,
+    "estimatedCostFcfa": 6500,
+    "steps": [
+      "Faites cuire le manioc ou le plantain dans l’eau jusqu’à ce qu’il soit tendre, lorsqu’il est prévu.",
+      "Faites revenir l’oignon et l’ail dans l’huile, puis ajoutez la tomate et le poisson fumé émietté.",
+      "Ajoutez le bouillon et laissez mijoter jusqu’à ce que la sauce soit parfumée.",
+      "Servez le poisson fumé en sauce avec le manioc, le plantain ou le riz de la recette."
+    ]
+  },
+  {
+    "id": "riz-poisson-fume",
+    "name": "Riz au poisson fumé",
+    "category": "Afrique centrale",
+    "ingredients": [
+      {
+        "name": "riz",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "poisson fumé",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 6000,
+    "steps": [
+      "Rincez le riz et faites-le cuire dans le bouillon jusqu’à ce qu’il soit presque tendre.",
+      "Faites revenir l’oignon et l’ail dans l’huile; ajoutez les tomates et le poisson fumé en morceaux.",
+      "Incorporez cette préparation au riz et poursuivez la cuisson à couvert à feu doux.",
+      "Vérifiez l’assaisonnement et servez chaud."
+    ]
+  },
+  {
+    "id": "poulet-coco-africain",
+    "name": "Poulet africain au lait de coco",
+    "category": "Afrique centrale",
+    "ingredients": [
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "lait de coco",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "curry",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 8500,
+    "steps": [
+      "Faites dorer les morceaux de poulet dans l’huile, puis réservez-les.",
+      "Faites revenir l’oignon et l’ail; ajoutez les tomates, le poivron ou le curry selon la recette.",
+      "Versez le bouillon ou le lait de coco, remettez le poulet et couvrez.",
+      "Laissez mijoter jusqu’à cuisson complète et viande tendre, puis servez avec du riz ou du manioc."
+    ]
+  },
+  {
+    "id": "soupe-poisson-piment",
+    "name": "Soupe de poisson pimentée",
+    "category": "Afrique centrale",
+    "ingredients": [
+      {
+        "name": "poisson frais",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 7500,
+    "steps": [
+      "Faites revenir l’oignon, l’ail, le piment et les tomates dans un peu d’huile.",
+      "Versez le bouillon et les épices, puis laissez frémir pour développer les arômes.",
+      "Ajoutez le poisson ou les crevettes en fin de cuisson et faites cuire doucement jusqu’à ce qu’ils soient juste cuits.",
+      "Rectifiez l’assaisonnement et servez le bouillon chaud."
+    ]
+  },
+  {
+    "id": "courge-feuilles-arachide",
+    "name": "Feuilles de courge à l’arachide",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "feuilles de courge",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "pâte d’arachide",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "poisson fumé",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Faites cuire les feuilles vertes dans un peu d’eau jusqu’à ce qu’elles soient tendres; égouttez si nécessaire.",
+      "Faites revenir l’oignon, l’ail et la tomate dans l’huile, puis ajoutez le poisson fumé lorsqu’il est prévu.",
+      "Délayez la pâte d’arachide dans le bouillon chaud et incorporez-la aux feuilles.",
+      "Laissez mijoter doucement jusqu’à obtenir une sauce onctueuse, puis salez et servez."
+    ]
+  },
+  {
+    "id": "riz-haricots-rouges",
+    "name": "Riz aux haricots rouges",
+    "category": "Afrique centrale",
+    "ingredients": [
+      {
+        "name": "riz",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "haricots rouges cuits",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Rincez le riz et faites-le cuire dans le bouillon jusqu’à ce qu’il soit presque tendre.",
+      "Faites revenir l’oignon et l’ail dans l’huile; ajoutez la tomate et les haricots cuits.",
+      "Versez les haricots en sauce sur le riz, couvrez et terminez la cuisson à feu doux.",
+      "Mélangez délicatement et servez chaud."
+    ]
+  },
+  {
+    "id": "oeufs-sauce-arachide",
+    "name": "Œufs en sauce d’arachide",
+    "category": "Congolaise",
+    "ingredients": [
+      {
+        "name": "œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "pâte d’arachide",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 35,
+    "estimatedCostFcfa": 4000,
+    "steps": [
+      "Faites cuire les œufs dans l’eau bouillante, refroidissez-les puis écalez-les.",
+      "Faites revenir l’oignon et l’ail dans l’huile, ajoutez les tomates et laissez compoter.",
+      "Délayez la pâte d’arachide dans le bouillon chaud, puis incorporez-la à la sauce.",
+      "Ajoutez les œufs et laissez mijoter quelques minutes. Salez et servez."
+    ]
+  },
+  {
+    "id": "riz-jollof-poulet",
+    "name": "Riz jollof au poulet",
+    "category": "Ouest-africaine",
+    "ingredients": [
+      {
+        "name": "riz",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron rouge",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 8000,
+    "steps": [
+      "Faites dorer le poulet dans l’huile, puis réservez-le.",
+      "Faites revenir l’oignon, l’ail et le poivron. Ajoutez les tomates et laissez réduire en sauce.",
+      "Ajoutez le riz rincé, le bouillon et le poulet; couvrez et faites cuire à feu doux jusqu’à absorption du liquide.",
+      "Vérifiez que le riz et le poulet sont cuits, puis servez chaud."
+    ]
+  },
+  {
+    "id": "soupe-egusi",
+    "name": "Soupe egusi aux épinards",
+    "category": "Nigériane",
+    "ingredients": [
+      {
+        "name": "graines de melon moulues",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "épinards",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "bœuf",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 8000,
+    "steps": [
+      "Faites dorer le bœuf avec l’oignon et l’ail, puis ajoutez le bouillon et laissez cuire jusqu’à tendreté.",
+      "Faites revenir les graines de melon moulues avec un peu d’huile et de tomate pour former une pâte épaisse.",
+      "Ajoutez cette préparation au bouillon, puis incorporez les épinards.",
+      "Laissez mijoter quelques minutes, salez et servez chaud."
+    ]
+  },
+  {
+    "id": "soupe-gombo-crevettes",
+    "name": "Soupe de gombo aux crevettes",
+    "category": "Ouest-africaine",
+    "ingredients": [
+      {
+        "name": "gombos",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "crevettes",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 8000,
+    "steps": [
+      "Faites revenir l’oignon, l’ail, le piment et les tomates dans un peu d’huile.",
+      "Versez le bouillon et les épices, puis laissez frémir pour développer les arômes.",
+      "Ajoutez le poisson ou les crevettes en fin de cuisson et faites cuire doucement jusqu’à ce qu’ils soient juste cuits.",
+      "Rectifiez l’assaisonnement et servez le bouillon chaud."
+    ]
+  },
+  {
+    "id": "ragout-arachide-legumes",
+    "name": "Ragoût de légumes à l’arachide",
+    "category": "Ouest-africaine",
+    "ingredients": [
+      {
+        "name": "patate douce",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "carottes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "pâte d’arachide",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 50,
+    "estimatedCostFcfa": 5500,
+    "steps": [
+      "Faites revenir l’oignon, l’ail et la tomate dans l’huile, puis ajoutez les légumes ou les œufs selon la recette.",
+      "Délayez la pâte d’arachide dans le bouillon chaud pour obtenir une sauce fluide.",
+      "Versez la sauce dans la casserole et laissez mijoter doucement jusqu’à ce que les ingrédients soient tendres.",
+      "Rectifiez le sel et servez chaud avec du riz ou un autre accompagnement."
+    ]
+  },
+  {
+    "id": "kelewele-plantain",
+    "name": "Kelewele (plantain épicé)",
+    "category": "Ghanéenne",
+    "ingredients": [
+      {
+        "name": "bananes plantain mûres",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "gingembre",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "piment en poudre",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "huile de friture",
+        "quantity": 700,
+        "unit": "ml"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 30,
+    "estimatedCostFcfa": 3500,
+    "steps": [
+      "Épluchez les plantains mûrs et coupez-les en cubes.",
+      "Mélangez-les avec le gingembre râpé et le piment en poudre.",
+      "Faites frire les morceaux par petites quantités jusqu’à ce qu’ils soient dorés et tendres.",
+      "Égouttez et servez chaud en accompagnement ou en collation."
+    ]
+  },
+  {
+    "id": "waakye-riz-haricots",
+    "name": "Waakye au riz et haricots",
+    "category": "Ghanéenne",
+    "ingredients": [
+      {
+        "name": "riz",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "haricots rouges secs",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "feuilles de sorgho",
+        "quantity": 2,
+        "unit": "feuilles"
+      },
+      {
+        "name": "eau",
+        "quantity": 1000,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Faites tremper les haricots, puis faites-les cuire avec les feuilles de sorgho dans de l’eau jusqu’à ce qu’ils commencent à ramollir.",
+      "Ajoutez le riz rincé dans la casserole et complétez avec de l’eau si nécessaire.",
+      "Faites cuire à couvert jusqu’à ce que le riz et les haricots soient tendres et que le liquide soit absorbé.",
+      "Retirez les feuilles de sorgho, salez et servez."
+    ]
+  },
+  {
+    "id": "red-red-haricots",
+    "name": "Red red (haricots à l’huile de palme)",
+    "category": "Ghanéenne",
+    "ingredients": [
+      {
+        "name": "haricots rouges secs",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "huile de palme",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bananes plantain",
+        "quantity": 4,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 65,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Faites tremper les haricots secs puis faites-les cuire jusqu’à tendreté; égouttez-les.",
+      "Faites revenir l’oignon et l’ail dans l’huile de palme, puis ajoutez les tomates.",
+      "Ajoutez les haricots et laissez mijoter jusqu’à ce que la sauce épaississe.",
+      "Servez avec du plantain mûr bouilli ou frit, préparé séparément."
+    ]
+  },
+  {
+    "id": "akara-beignets-haricots",
+    "name": "Akara (beignets de niébé)",
+    "category": "Nigériane",
+    "ingredients": [
+      {
+        "name": "niébé trempé",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "huile de friture",
+        "quantity": 700,
+        "unit": "ml"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 40,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Préparez la pâte ou la farce avec les ingrédients de la recette; ajoutez un peu d’eau seulement si nécessaire.",
+      "Formez de petites portions régulières avec les mains ou deux cuillères.",
+      "Faites frire par petites quantités dans une huile chaude jusqu’à ce qu’elles soient dorées et cuites à cœur.",
+      "Égouttez sur du papier absorbant et servez chaud."
+    ]
+  },
+  {
+    "id": "fufu-plantain",
+    "name": "Fufu de plantain",
+    "category": "Ouest-africaine",
+    "ingredients": [
+      {
+        "name": "bananes plantain vertes",
+        "quantity": 6,
+        "unit": "pièces"
+      },
+      {
+        "name": "eau",
+        "quantity": 1000,
+        "unit": "ml"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 35,
+    "estimatedCostFcfa": 3000,
+    "steps": [
+      "Épluchez les plantains verts, coupez-les en morceaux et faites-les cuire dans l’eau jusqu’à ce qu’ils soient tendres.",
+      "Égouttez-les en réservant un peu d’eau de cuisson.",
+      "Pilez ou écrasez les plantains chauds en ajoutant juste assez d’eau réservée pour former une pâte ferme et lisse.",
+      "Façonnez en portions et servez chaud avec une sauce."
+    ]
+  },
+  {
+    "id": "attieke-poisson",
+    "name": "Attiéké au poisson grillé",
+    "category": "Ivoirienne",
+    "ingredients": [
+      {
+        "name": "poisson entier",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "attiéké",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "citron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 8500,
+    "steps": [
+      "Nettoyez le poisson, entaillez sa peau et assaisonnez-le de citron, d’ail, de piment et de sel.",
+      "Faites griller le poisson à chaleur moyenne en le retournant délicatement jusqu’à cuisson complète.",
+      "Préparez l’accompagnement indiqué (attiéké ou sauce tomate) pendant la cuisson.",
+      "Servez chaud avec l’accompagnement."
+    ]
+  },
+  {
+    "id": "kedjenou-poulet",
+    "name": "Kédjénou de poulet",
+    "category": "Ivoirienne",
+    "ingredients": [
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "aubergine",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 70,
+    "estimatedCostFcfa": 8000,
+    "steps": [
+      "Coupez le poulet et l’aubergine en morceaux; émincez les tomates, l’oignon, l’ail et le piment.",
+      "Déposez les ingrédients dans une marmite à couvercle bien ajusté et mélangez.",
+      "Faites cuire à feu doux en remuant ou en secouant régulièrement la marmite; le poulet mijote dans le jus des légumes.",
+      "Vérifiez que le poulet est cuit à cœur, rectifiez le sel et servez chaud."
+    ]
+  },
+  {
+    "id": "thieboudienne",
+    "name": "Thiéboudienne",
+    "category": "Sénégalaise",
+    "ingredients": [
+      {
+        "name": "riz",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "poisson blanc",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "carotte",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "chou",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "concentré de tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 90,
+    "estimatedCostFcfa": 10000,
+    "steps": [
+      "Assaisonnez le poisson et faites-le dorer dans l’huile, puis réservez-le.",
+      "Faites revenir l’oignon, l’ail et le concentré de tomate; ajoutez le bouillon et les légumes coupés.",
+      "Lorsque les légumes sont presque tendres, retirez-les et ajoutez le riz rincé au bouillon.",
+      "Remettez le poisson et les légumes en fin de cuisson; laissez le riz absorber le bouillon puis servez."
+    ]
+  },
+  {
+    "id": "pepper-soup-poisson",
+    "name": "Pepper soup au poisson",
+    "category": "Nigériane",
+    "ingredients": [
+      {
+        "name": "poisson frais",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "mélange d’épices pepper soup",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 8000,
+    "steps": [
+      "Faites revenir l’oignon, l’ail, le piment et les tomates dans un peu d’huile.",
+      "Versez le bouillon et les épices, puis laissez frémir pour développer les arômes.",
+      "Ajoutez le poisson ou les crevettes en fin de cuisson et faites cuire doucement jusqu’à ce qu’ils soient juste cuits.",
+      "Rectifiez l’assaisonnement et servez le bouillon chaud."
+    ]
+  },
+  {
+    "id": "curry-chevre-africain",
+    "name": "Curry de chèvre africain",
+    "category": "Afrique de l’Ouest",
+    "ingredients": [
+      {
+        "name": "chèvre",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "curry",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 90,
+    "estimatedCostFcfa": 10000,
+    "steps": [
+      "Faites dorer les morceaux de chèvre dans l’huile, puis ajoutez l’oignon et l’ail.",
+      "Ajoutez le curry et les tomates; mélangez pour enrober la viande.",
+      "Versez le bouillon, couvrez et laissez mijoter doucement jusqu’à ce que la chèvre soit tendre.",
+      "Salez et servez avec du riz ou du manioc."
+    ]
+  },
+  {
+    "id": "suya-boeuf",
+    "name": "Suya de bœuf",
+    "category": "Nigériane",
+    "ingredients": [
+      {
+        "name": "bœuf",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "cacahuètes moulues",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "paprika",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 35,
+    "estimatedCostFcfa": 9000,
+    "steps": [
+      "Coupez le bœuf en lanières et mélangez les cacahuètes moulues avec le paprika, le piment et le sel.",
+      "Enrobez la viande du mélange d’épices et enfilez-la sur des brochettes.",
+      "Faites griller à feu moyen en retournant jusqu’à ce que la viande soit cuite à votre goût.",
+      "Servez chaud avec l’oignon émincé."
+    ]
+  },
+  {
+    "id": "bouillie-igname",
+    "name": "Bouillie d’igname épicée",
+    "category": "Ghanéenne",
+    "ingredients": [
+      {
+        "name": "igname",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "poisson fumé",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 50,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Épluchez l’igname et coupez-la en cubes réguliers.",
+      "Faites revenir l’oignon, l’ail et la tomate dans l’huile, puis ajoutez l’igname et le bouillon.",
+      "Faites cuire à couvert jusqu’à ce que l’igname soit très tendre; écrasez-en une partie pour épaissir la bouillie.",
+      "Ajoutez le poisson fumé en morceaux, salez et laissez réchauffer avant de servir."
+    ]
+  },
+  {
+    "id": "moi-moi",
+    "name": "Moi-moi (flan de niébé)",
+    "category": "Nigériane",
+    "ingredients": [
+      {
+        "name": "niébé décortiqué",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "poivron rouge",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Égouttez le niébé décortiqué et mixez-le avec le poivron, l’oignon, l’ail, l’huile et le bouillon jusqu’à obtenir une pâte lisse.",
+      "Incorporez les œufs battus et répartissez la préparation dans des moules légèrement huilés.",
+      "Faites cuire à la vapeur jusqu’à ce que les flans soient fermes et cuits à cœur.",
+      "Laissez reposer quelques minutes avant de démouler et de servir."
+    ]
+  },
+  {
+    "id": "efo-riro",
+    "name": "Efo riro aux légumes verts",
+    "category": "Nigériane",
+    "ingredients": [
+      {
+        "name": "épinards",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "poisson fumé",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "piment",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 6500,
+    "steps": [
+      "Faites cuire les feuilles vertes dans un peu d’eau jusqu’à ce qu’elles soient tendres; égouttez si nécessaire.",
+      "Faites revenir l’oignon, l’ail et la tomate dans l’huile, puis ajoutez le poisson fumé lorsqu’il est prévu.",
+      "Délayez la pâte d’arachide dans le bouillon chaud et incorporez-la aux feuilles.",
+      "Laissez mijoter doucement jusqu’à obtenir une sauce onctueuse, puis salez et servez."
+    ]
+  },
+  {
+    "id": "banku-sauce-poisson",
+    "name": "Banku à la sauce tomate et poisson",
+    "category": "Ghanéenne",
+    "ingredients": [
+      {
+        "name": "farine de maïs fermentée",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "farine de manioc",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "poisson frais",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 8000,
+    "steps": [
+      "Mélangez les farines de maïs et de manioc avec de l’eau jusqu’à obtenir une pâte lisse.",
+      "Faites cuire à feu doux en remuant constamment jusqu’à ce que la pâte devienne ferme et élastique; façonnez des portions.",
+      "Pour la sauce, faites revenir l’oignon et l’ail, ajoutez les tomates et le poisson, puis laissez cuire jusqu’à cuisson complète.",
+      "Servez le banku chaud accompagné de la sauce au poisson."
+    ]
+  },
+  {
+    "id": "gari-foto",
+    "name": "Gari foto aux légumes",
+    "category": "Ghanéenne",
+    "ingredients": [
+      {
+        "name": "gari",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 30,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Humidifiez le gari avec un peu d’eau et laissez-le gonfler quelques minutes sans le détremper.",
+      "Faites revenir l’oignon, l’ail, le poivron et la tomate dans l’huile.",
+      "Ajoutez les œufs battus et brouillez-les dans la poêle, puis incorporez le gari humidifié.",
+      "Faites sauter quelques minutes, salez et servez chaud."
+    ]
+  },
+  {
+    "id": "sukuma-wiki-ugali",
+    "name": "Sukuma wiki et ugali",
+    "category": "Kényane",
+    "ingredients": [
+      {
+        "name": "feuilles de chou kale",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "farine de maïs",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "eau",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 40,
+    "estimatedCostFcfa": 4000,
+    "steps": [
+      "Portez l’eau à ébullition et versez la farine de maïs en pluie en remuant sans arrêt.",
+      "Faites cuire l’ugali à feu doux en le travaillant jusqu’à ce qu’il soit ferme et homogène; gardez-le couvert.",
+      "Faites revenir l’oignon, l’ail et la tomate dans l’huile, puis ajoutez le kale émincé.",
+      "Faites cuire les feuilles jusqu’à ce qu’elles soient tendres et servez avec l’ugali."
+    ]
+  },
+  {
+    "id": "pilau-kenyan",
+    "name": "Pilau kényan",
+    "category": "Kényane",
+    "ingredients": [
+      {
+        "name": "riz",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "bœuf",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "mélange d’épices pilau",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 6500,
+    "steps": [
+      "Faites revenir l’oignon dans l’huile jusqu’à ce qu’il soit doré, puis ajoutez le bœuf et faites-le dorer.",
+      "Ajoutez le mélange d’épices pilau et remuez pour parfumer la viande.",
+      "Versez le riz rincé et le bouillon; couvrez et faites cuire à feu doux jusqu’à absorption du liquide.",
+      "Laissez reposer quelques minutes, égrenez à la fourchette et servez."
+    ]
+  },
+  {
+    "id": "chakalaka",
+    "name": "Chakalaka de légumes",
+    "category": "Sud-africaine",
+    "ingredients": [
+      {
+        "name": "haricots blancs cuits",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "carottes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 35,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Faites revenir l’oignon et l’ail dans l’huile, puis ajoutez les carottes et le poivron en dés.",
+      "Ajoutez les tomates et laissez cuire jusqu’à ce que les légumes commencent à s’attendrir.",
+      "Incorporez les haricots blancs cuits et laissez mijoter quelques minutes.",
+      "Salez et servez chaud ou à température ambiante."
+    ]
+  },
+  {
+    "id": "tagine-poulet-citron",
+    "name": "Tajine de poulet au citron",
+    "category": "Marocaine",
+    "ingredients": [
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "citron confit",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "olives vertes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 75,
+    "estimatedCostFcfa": 9000,
+    "steps": [
+      "Faites revenir l’oignon et l’ail dans l’huile, puis faites dorer les morceaux de poulet.",
+      "Ajoutez le citron confit, les olives et la tomate, puis versez le bouillon.",
+      "Couvrez et laissez mijoter à feu doux jusqu’à ce que le poulet soit tendre et la sauce parfumée.",
+      "Goûtez avant de saler, car le citron confit et les olives sont déjà salés."
+    ]
+  },
+  {
+    "id": "harira",
+    "name": "Harira marocaine",
+    "category": "Marocaine",
+    "ingredients": [
+      {
+        "name": "pois chiches cuits",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "lentilles",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "tomates concassées",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 70,
+    "estimatedCostFcfa": 6000,
+    "steps": [
+      "Faites revenir l’oignon et l’ail dans l’huile, puis ajoutez les tomates et le bouillon.",
+      "Ajoutez les lentilles et laissez cuire jusqu’à ce qu’elles commencent à devenir tendres.",
+      "Incorporez les pois chiches cuits et poursuivez la cuisson jusqu’à ce que la soupe épaississe.",
+      "Salez, ajustez la consistance avec un peu d’eau si nécessaire et servez chaud."
+    ]
+  },
+  {
+    "id": "shakshuka",
+    "name": "Shakshuka",
+    "category": "Tunisienne",
+    "ingredients": [
+      {
+        "name": "œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron rouge",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "cumin",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 30,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Faites revenir l’oignon et le poivron dans l’huile jusqu’à ce qu’ils soient tendres.",
+      "Ajoutez les tomates, le cumin et le sel, puis laissez mijoter jusqu’à obtenir une sauce épaisse.",
+      "Creusez des petits puits dans la sauce et cassez-y les œufs.",
+      "Couvrez et faites cuire jusqu’à ce que les blancs soient pris, en gardant les jaunes selon votre goût."
+    ]
+  },
+  {
+    "id": "koshari",
+    "name": "Koshari égyptien",
+    "category": "Égyptienne",
+    "ingredients": [
+      {
+        "name": "riz",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "lentilles",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "macaroni",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "pois chiches cuits",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomates concassées",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Faites cuire séparément le riz, les lentilles et les macaroni dans de l’eau salée; égouttez-les.",
+      "Faites mijoter les tomates avec l’oignon, l’ail et l’huile pour préparer une sauce épaisse.",
+      "Faites revenir le reste de l’oignon jusqu’à ce qu’il soit doré et croustillant.",
+      "Servez les céréales et légumineuses superposées, nappées de sauce tomate et garnies d’oignons."
+    ]
+  },
+  {
+    "id": "romazava-boeuf",
+    "name": "Romazava au bœuf",
+    "category": "Malgache",
+    "ingredients": [
+      {
+        "name": "bœuf",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "brèdes mafana",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 75,
+    "estimatedCostFcfa": 8500,
+    "steps": [
+      "Faites dorer les morceaux de bœuf dans l’huile chaude, puis réservez-les.",
+      "Faites revenir l’oignon et l’ail; ajoutez les tomates et le bouillon.",
+      "Remettez le bœuf, couvrez et laissez mijoter jusqu’à ce qu’il commence à devenir tendre.",
+      "Ajoutez le chou lorsqu’il est prévu et poursuivez la cuisson jusqu’à tendreté. Salez et servez."
+    ]
+  },
+  {
+    "id": "doro-wat",
+    "name": "Doro wat (poulet épicé)",
+    "category": "Éthiopienne",
+    "ingredients": [
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "mélange berbere",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 90,
+    "estimatedCostFcfa": 9000,
+    "steps": [
+      "Faites dorer les morceaux de poulet dans l’huile, puis réservez-les.",
+      "Faites revenir l’oignon et l’ail; ajoutez les tomates, le poivron ou le curry selon la recette.",
+      "Versez le bouillon ou le lait de coco, remettez le poulet et couvrez.",
+      "Laissez mijoter jusqu’à cuisson complète et viande tendre, puis servez avec du riz ou du manioc."
+    ]
+  },
+  {
+    "id": "lentilles-berbere",
+    "name": "Lentilles au berbere",
+    "category": "Éthiopienne",
+    "ingredients": [
+      {
+        "name": "lentilles",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "mélange berbere",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 50,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Faites tremper et cuire les légumineuses sèches jusqu’à tendreté; égouttez-les si nécessaire.",
+      "Faites revenir l’oignon et l’ail dans l’huile, puis ajoutez tomate et épices.",
+      "Ajoutez les légumineuses cuites, le maïs ou les légumes prévus et un peu de bouillon ou d’eau.",
+      "Laissez mijoter jusqu’à ce que la sauce épaississe, salez et servez chaud."
+    ]
+  },
+  {
+    "id": "tajine-legumes",
+    "name": "Tajine de légumes",
+    "category": "Marocaine",
+    "ingredients": [
+      {
+        "name": "courgette",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "carottes",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "pois chiches cuits",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 5500,
+    "steps": [
+      "Faites revenir l’oignon et l’ail dans l’huile, puis ajoutez les carottes et les tomates.",
+      "Ajoutez les courgettes, les pois chiches et le bouillon; mélangez doucement.",
+      "Couvrez et laissez mijoter jusqu’à ce que tous les légumes soient tendres sans se défaire.",
+      "Rectifiez l’assaisonnement et servez avec de la semoule."
+    ]
+  },
+  {
+    "id": "salade-couscous",
+    "name": "Salade de couscous aux herbes",
+    "category": "Maghrébine",
+    "ingredients": [
+      {
+        "name": "semoule de couscous",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "concombre",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "citron",
+        "quantity": 2,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 25,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Lavez et préparez les légumes, les herbes et les agrumes.",
+      "Faites gonfler la semoule à l’eau chaude si la recette en contient; sinon, coupez les légumes en morceaux ou petits dés.",
+      "Mélangez délicatement les ingrédients avec le jus de citron et l’assaisonnement.",
+      "Servez frais sans attendre."
+    ]
+  },
+  {
+    "id": "poisson-chermoula",
+    "name": "Poisson à la chermoula",
+    "category": "Marocaine",
+    "ingredients": [
+      {
+        "name": "poisson blanc",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "persil",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "coriandre",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "citron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 40,
+    "estimatedCostFcfa": 8500,
+    "steps": [
+      "Hachez le persil et la coriandre, puis mélangez-les avec le citron, l’ail, l’huile et le sel.",
+      "Badigeonnez le poisson de chermoula et laissez mariner au frais pendant 20 minutes.",
+      "Faites griller ou cuire au four en retournant si nécessaire, jusqu’à cuisson complète.",
+      "Servez chaud avec le reste de chermoula et un accompagnement."
+    ]
+  },
+  {
+    "id": "poulet-tikka",
+    "name": "Poulet tikka",
+    "category": "Indienne",
+    "ingredients": [
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "yaourt nature",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "garam masala",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "citron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 40,
+    "estimatedCostFcfa": 8500,
+    "steps": [
+      "Mélangez le yaourt, le garam masala, le citron, l’ail et le sel.",
+      "Coupez le poulet en morceaux, enrobez-les de marinade et laissez reposer au frais au moins 30 minutes.",
+      "Faites griller les morceaux ou cuisez-les au four chaud jusqu’à ce qu’ils soient dorés et cuits à cœur.",
+      "Servez chaud avec du riz ou du pain."
+    ]
+  },
+  {
+    "id": "dal-lentilles",
+    "name": "Dal de lentilles",
+    "category": "Indienne",
+    "ingredients": [
+      {
+        "name": "lentilles corail",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "lait de coco",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "curcuma",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Faites tremper et cuire les légumineuses sèches jusqu’à tendreté; égouttez-les si nécessaire.",
+      "Faites revenir l’oignon et l’ail dans l’huile, puis ajoutez tomate et épices.",
+      "Ajoutez les légumineuses cuites, le maïs ou les légumes prévus et un peu de bouillon ou d’eau.",
+      "Laissez mijoter jusqu’à ce que la sauce épaississe, salez et servez chaud."
+    ]
+  },
+  {
+    "id": "riz-biryani-legumes",
+    "name": "Biryani de légumes",
+    "category": "Indienne",
+    "ingredients": [
+      {
+        "name": "riz basmati",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "pommes de terre",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "petits pois",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "garam masala",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "estimatedCostFcfa": 6000,
+    "steps": [
+      "Faites revenir l’oignon dans l’huile, puis ajoutez le garam masala et les pommes de terre en dés.",
+      "Ajoutez les petits pois et un peu d’eau; faites cuire jusqu’à ce que les légumes commencent à s’attendrir.",
+      "Incorporez le riz rincé et de l’eau en quantité adaptée, couvrez et faites cuire à feu doux.",
+      "Laissez reposer quelques minutes, égrenez et servez."
+    ]
+  },
+  {
+    "id": "samosas-legumes",
+    "name": "Samosas aux légumes",
+    "category": "Indienne",
+    "ingredients": [
+      {
+        "name": "feuilles de brick",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "pommes de terre",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "petits pois",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "curry",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Faites cuire les pommes de terre en dés jusqu’à ce qu’elles soient tendres; égouttez-les.",
+      "Mélangez-les avec les petits pois, le curry, l’oignon et le sel pour préparer la farce.",
+      "Déposez un peu de farce sur chaque feuille de brick, pliez en triangle et scellez le bord.",
+      "Faites dorer au four ou dans un peu d’huile chaude, puis égouttez et servez."
+    ]
+  },
+  {
+    "id": "curry-pois-chiches",
+    "name": "Curry de pois chiches",
+    "category": "Indienne",
+    "ingredients": [
+      {
+        "name": "pois chiches cuits",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "lait de coco",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "curry",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 40,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Faites revenir l’oignon et l’ail dans l’huile, puis ajoutez la tomate et le curry.",
+      "Incorporez les pois chiches cuits et le lait de coco.",
+      "Laissez mijoter à feu doux jusqu’à ce que la sauce épaississe et enrobe les pois chiches.",
+      "Salez et servez avec du riz."
+    ]
+  },
+  {
+    "id": "fried-rice-oeuf",
+    "name": "Riz sauté aux œufs",
+    "category": "Asiatique",
+    "ingredients": [
+      {
+        "name": "riz cuit",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "carotte",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "sauce soja",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 25,
+    "estimatedCostFcfa": 4500,
+    "steps": [
+      "Faites cuire le riz à l’avance dans de l’eau salée, puis laissez-le refroidir légèrement.",
+      "Faites revenir l’oignon et l’ail dans l’huile; ajoutez la carotte, le poivron et les petits pois.",
+      "Ajoutez le riz cuit et faites sauter quelques minutes. Pour la version aux œufs, brouillez-les d’abord dans la poêle et réservez-les.",
+      "Salez, mélangez et servez chaud."
+    ]
+  },
+  {
+    "id": "nouilles-legumes",
+    "name": "Nouilles sautées aux légumes",
+    "category": "Asiatique",
+    "ingredients": [
+      {
+        "name": "nouilles",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "chou",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "carotte",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "sauce soja",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 25,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Faites cuire les nouilles selon les indications du paquet, puis égouttez-les.",
+      "Faites sauter l’oignon, l’ail, le chou et la carotte dans une poêle chaude avec l’huile.",
+      "Ajoutez les nouilles et la sauce soja, puis faites sauter le tout quelques minutes.",
+      "Salez si nécessaire et servez chaud."
+    ]
+  },
+  {
+    "id": "tofu-curry-coco",
+    "name": "Tofu au curry et coco",
+    "category": "Asiatique",
+    "ingredients": [
+      {
+        "name": "tofu ferme",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "lait de coco",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "curry",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "épinards",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 40,
+    "estimatedCostFcfa": 6500,
+    "steps": [
+      "Coupez le tofu en cubes et faites-les dorer dans l’huile, puis réservez-les.",
+      "Faites revenir l’oignon et l’ail avec le curry, puis ajoutez la tomate.",
+      "Versez le lait de coco et remettez le tofu; laissez mijoter doucement.",
+      "Ajoutez les épinards en fin de cuisson, salez et servez avec du riz."
+    ]
+  },
+  {
+    "id": "soupe-ramen-poulet",
+    "name": "Soupe ramen au poulet",
+    "category": "Japonaise",
+    "ingredients": [
+      {
+        "name": "nouilles ramen",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "poulet",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "œufs",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 35,
+    "estimatedCostFcfa": 7500,
+    "steps": [
+      "Faites cuire le poulet dans le bouillon avec l’oignon et l’ail jusqu’à ce qu’il soit cuit; effilochez-le.",
+      "Faites cuire les nouilles ramen séparément selon les indications du paquet, puis égouttez-les.",
+      "Faites cuire les œufs à part, écalez-les et coupez-les en deux.",
+      "Répartissez les nouilles dans des bols, versez le bouillon chaud et ajoutez le poulet et l’œuf."
+    ]
+  },
+  {
+    "id": "sushi-bowl-saumon",
+    "name": "Bol de riz au saumon",
+    "category": "Japonaise",
+    "ingredients": [
+      {
+        "name": "riz à sushi",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "saumon",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "concombre",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "sauce soja",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "vinaigre de riz",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 35,
+    "estimatedCostFcfa": 10000,
+    "steps": [
+      "Rincez le riz à sushi plusieurs fois, puis faites-le cuire selon les indications du paquet.",
+      "Laissez le riz tiédir et assaisonnez-le avec le vinaigre de riz.",
+      "Coupez le concombre et le saumon en tranches ou en dés; gardez le poisson au frais jusqu’au service.",
+      "Répartissez le riz dans des bols, ajoutez le saumon et le concombre, puis assaisonnez de sauce soja."
+    ]
+  },
+  {
+    "id": "tacos-haricots",
+    "name": "Tacos aux haricots et légumes",
+    "category": "Mexicaine",
+    "ingredients": [
+      {
+        "name": "tortillas",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "haricots rouges cuits",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "maïs doux",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "avocat",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 30,
+    "estimatedCostFcfa": 5500,
+    "steps": [
+      "Réchauffez les tortillas dans une poêle sèche ou selon les indications du paquet.",
+      "Faites revenir l’oignon, l’ail et la tomate dans l’huile, puis ajoutez les haricots et le maïs.",
+      "Laissez mijoter quelques minutes et rectifiez l’assaisonnement.",
+      "Garnissez les tortillas de la préparation chaude et ajoutez l’avocat coupé juste avant de servir."
+    ]
+  },
+  {
+    "id": "chili-sin-carne",
+    "name": "Chili sin carne",
+    "category": "Mexicaine",
+    "ingredients": [
+      {
+        "name": "haricots rouges cuits",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "maïs doux",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomates concassées",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "estimatedCostFcfa": 5000,
+    "steps": [
+      "Faites revenir l’oignon, l’ail et le poivron dans l’huile jusqu’à ce qu’ils soient tendres.",
+      "Ajoutez les tomates concassées et laissez mijoter quelques minutes.",
+      "Incorporez les haricots et le maïs, puis laissez cuire à feu doux jusqu’à épaississement.",
+      "Salez et servez chaud avec du riz ou des tortillas."
+    ]
+  },
+  {
+    "id": "guacamole",
+    "name": "Guacamole maison",
+    "category": "Mexicaine",
+    "ingredients": [
+      {
+        "name": "avocats",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "citron vert",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomate",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "coriandre",
+        "quantity": 15,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 15,
+    "estimatedCostFcfa": 3500,
+    "steps": [
+      "Lavez et préparez les légumes, les herbes et les agrumes.",
+      "Faites gonfler la semoule à l’eau chaude si la recette en contient; sinon, coupez les légumes en morceaux ou petits dés.",
+      "Mélangez délicatement les ingrédients avec le jus de citron et l’assaisonnement.",
+      "Servez frais sans attendre."
+    ]
+  },
+  {
+    "id": "ratatouille",
+    "name": "Ratatouille",
+    "category": "Française",
+    "ingredients": [
+      {
+        "name": "aubergine",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "courgette",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "poivron",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "tomates",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 6000,
+    "steps": [
+      "Coupez l’aubergine, la courgette, le poivron et les tomates en morceaux; émincez l’oignon et l’ail.",
+      "Faites revenir successivement les légumes dans l’huile pour les faire légèrement dorer.",
+      "Réunissez-les dans une casserole et laissez mijoter à couvert jusqu’à ce qu’ils soient tendres sans se défaire.",
+      "Salez et servez chaud ou à température ambiante."
+    ]
+  },
+  {
+    "id": "quiche-epinards",
+    "name": "Quiche aux épinards",
+    "category": "Française",
+    "ingredients": [
+      {
+        "name": "pâte brisée",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "épinards",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "œufs",
+        "quantity": 3,
+        "unit": "pièces"
+      },
+      {
+        "name": "crème",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "estimatedCostFcfa": 6500,
+    "steps": [
+      "Préchauffez le four à 180 °C et foncez un moule avec la pâte brisée.",
+      "Faites revenir l’oignon, ajoutez les épinards et cuisez jusqu’à évaporation de leur eau; laissez tiédir.",
+      "Battez les œufs avec la crème, mélangez aux épinards et versez sur la pâte.",
+      "Faites cuire au four jusqu’à ce que la garniture soit prise et le dessus doré."
+    ]
+  },
+  {
+    "id": "gratin-pommes-terre",
+    "name": "Gratin de pommes de terre",
+    "category": "Française",
+    "ingredients": [
+      {
+        "name": "pommes de terre",
+        "quantity": 800,
+        "unit": "g"
+      },
+      {
+        "name": "crème",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "fromage râpé",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "muscade",
+        "quantity": 1,
+        "unit": "c. à café"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 65,
+    "estimatedCostFcfa": 6000,
+    "steps": [
+      "Préchauffez le four à 180 °C et beurrez légèrement un plat à gratin.",
+      "Épluchez les pommes de terre et coupez-les en fines rondelles; disposez-les avec l’oignon émincé.",
+      "Versez la crème, ajoutez la muscade et le fromage râpé.",
+      "Faites cuire au four jusqu’à ce que les pommes de terre soient tendres et le dessus bien doré."
+    ]
+  },
+  {
+    "id": "risotto-champignons",
+    "name": "Risotto aux champignons",
+    "category": "Italienne",
+    "ingredients": [
+      {
+        "name": "riz arborio",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "champignons",
+        "quantity": 2,
+        "unit": "pièces"
+      },
+      {
+        "name": "bouillon",
+        "quantity": 600,
+        "unit": "ml"
+      },
+      {
+        "name": "parmesan",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "oignon",
+        "quantity": 1,
+        "unit": "pièce"
+      },
+      {
+        "name": "ail",
+        "quantity": 2,
+        "unit": "gousses"
+      },
+      {
+        "name": "huile",
+        "quantity": 2,
+        "unit": "c. à soupe"
+      },
+      {
+        "name": "sel",
+        "quantity": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "servings": 4,
+    "durationMinutes": 40,
+    "estimatedCostFcfa": 7000,
+    "steps": [
+      "Faites chauffer le bouillon et gardez-le chaud.",
+      "Faites revenir l’oignon et les champignons dans l’huile, puis ajoutez le riz arborio et remuez jusqu’à ce qu’il soit nacré.",
+      "Ajoutez le bouillon chaud louche par louche en remuant souvent, en attendant qu’il soit absorbé avant d’en rajouter.",
+      "Quand le riz est crémeux et tendre, incorporez le parmesan, salez et servez aussitôt."
     ]
   }
 ]
