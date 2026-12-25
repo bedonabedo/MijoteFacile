@@ -4,6 +4,8 @@ const ingredientInput = document.querySelector("#ingredient-input");
 const ingredientPicker = document.querySelector("#ingredient-picker");
 const selectedIngredients = document.querySelector("#selected-ingredients");
 const ingredientStatus = document.querySelector("#ingredient-status");
+const peopleSelect = document.querySelector("#people-count");
+const budgetInput = document.querySelector("#budget");
 const recipeGrid = document.querySelector("#recipe-grid");
 const recipeCount = document.querySelector("#recipe-count");
 const popularTitle = document.querySelector("#popular-title");
@@ -11,30 +13,66 @@ const emptyState = document.querySelector("#empty-state");
 const recipeDialog = document.querySelector("#recipe-dialog");
 const initialRecipeCards = [...recipeGrid.children];
 let recipes = [];
+let hasSearched = false;
+let currentDialogRecipeId = null;
 
 const popularRecipeDetails = {
   riz: {
     title: "Riz sauté aux légumes",
-    servings: "Pour 4 personnes · 25 minutes · Facile",
-    ingredients: ["300 g de riz cuit", "1 carotte", "1 oignon", "1 poivron", "2 cuillères d'huile", "Sel et poivre"],
+    servings: 4,
+    durationMinutes: 25,
+    difficulty: "Facile",
+    ingredients: [
+      { name: "riz cuit", quantity: 300, unit: "g" },
+      { name: "carotte", quantity: 1, unit: "pièce" },
+      { name: "oignon", quantity: 1, unit: "pièce" },
+      { name: "poivron", quantity: 1, unit: "pièce" },
+      { name: "huile", quantity: 2, unit: "c. à soupe" },
+      { name: "sel et poivre", quantity: 1, unit: "pincée" }
+    ],
     steps: ["Émincez l'oignon et coupez les légumes en petits dés.", "Faites revenir l'oignon et les légumes dans une poêle chaude avec l'huile.", "Ajoutez le riz cuit, mélangez et faites sauter quelques minutes. Assaisonnez avant de servir."]
   },
   pates: {
     title: "Pâtes à la tomate maison",
-    servings: "Pour 4 personnes · 20 minutes · Facile",
-    ingredients: ["400 g de pâtes", "4 tomates mûres", "1 oignon", "1 cuillère d'huile", "Sel, poivre et herbes"],
+    servings: 4,
+    durationMinutes: 20,
+    difficulty: "Facile",
+    ingredients: [
+      { name: "pâtes", quantity: 400, unit: "g" },
+      { name: "tomates mûres", quantity: 4, unit: "pièces" },
+      { name: "oignon", quantity: 1, unit: "pièce" },
+      { name: "huile", quantity: 1, unit: "c. à soupe" },
+      { name: "sel, poivre et herbes", quantity: 1, unit: "pincée" }
+    ],
     steps: ["Faites cuire les pâtes dans une casserole d'eau salée.", "Faites revenir l'oignon émincé, puis ajoutez les tomates coupées en dés et les herbes.", "Laissez mijoter quelques minutes. Mélangez avec les pâtes égouttées et servez chaud."]
   },
   omelette: {
     title: "Omelette tomate & oignon",
-    servings: "Pour 2 personnes · 15 minutes · Très facile",
-    ingredients: ["4 œufs", "1 tomate", "1 petit oignon", "1 cuillère d'huile", "Sel et poivre"],
+    servings: 2,
+    durationMinutes: 15,
+    difficulty: "Très facile",
+    ingredients: [
+      { name: "œufs", quantity: 4, unit: "pièces" },
+      { name: "tomate", quantity: 1, unit: "pièce" },
+      { name: "oignon", quantity: 1, unit: "petit" },
+      { name: "huile", quantity: 1, unit: "c. à soupe" },
+      { name: "sel et poivre", quantity: 1, unit: "pincée" }
+    ],
     steps: ["Battez les œufs avec le sel et le poivre.", "Faites revenir l'oignon et la tomate en petits morceaux dans une poêle huilée.", "Versez les œufs battus et faites cuire doucement jusqu'à la consistance souhaitée."]
   },
   salade: {
     title: "Salade croquante à l'avocat",
-    servings: "Pour 2 personnes · 15 minutes · Facile",
-    ingredients: ["1 avocat mûr", "2 tomates", "Quelques feuilles de salade", "1 petit oignon", "Jus de citron, huile, sel et poivre"],
+    servings: 2,
+    durationMinutes: 15,
+    difficulty: "Facile",
+    ingredients: [
+      { name: "avocat mûr", quantity: 1, unit: "pièce" },
+      { name: "tomates", quantity: 2, unit: "pièces" },
+      { name: "feuilles de salade", quantity: 4, unit: "feuilles" },
+      { name: "oignon", quantity: 1, unit: "petit" },
+      { name: "jus de citron et huile", quantity: 1, unit: "c. à soupe" },
+      { name: "sel et poivre", quantity: 1, unit: "pincée" }
+    ],
     steps: ["Lavez les légumes. Coupez l'avocat et les tomates en morceaux.", "Émincez l'oignon et mélangez-le aux légumes dans un saladier.", "Assaisonnez avec le citron, un filet d'huile, du sel et du poivre."]
   }
 };
@@ -112,6 +150,22 @@ function createTextElement(tagName, className, text) {
   return element;
 }
 
+function selectedServings() {
+  return Number(peopleSelect.value) || 2;
+}
+
+function formatFcfa(amount) {
+  return new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 0 }).format(amount);
+}
+
+function formatQuantity(amount) {
+  return new Intl.NumberFormat("fr-FR", { maximumFractionDigits: 2 }).format(amount);
+}
+
+function estimatedRecipeCost(recipe, servings = selectedServings()) {
+  return Math.round((recipe.estimatedCostFcfa * servings) / recipe.servings);
+}
+
 function createIngredientList(title, ingredients, available) {
   const section = document.createElement("section");
   section.className = `match-list ${available ? "available-list" : "missing-list"}`;
@@ -136,6 +190,7 @@ function createIngredientList(title, ingredients, available) {
 
 function createRecipeCard(result) {
   const { recipe, available, missing, percentage } = result;
+  const servings = selectedServings();
   const card = document.createElement("article");
   card.className = "recipe-card result-card";
 
@@ -152,8 +207,13 @@ function createRecipeCard(result) {
   content.append(createTextElement(
     "p",
     "result-meta",
-    `${recipe.durationMinutes} min · ${recipe.servings} personnes`
+    `${recipe.durationMinutes} min · ${servings} personne${servings > 1 ? "s" : ""}`
   ));
+  const cost = document.createElement("p");
+  cost.className = "estimated-cost";
+  cost.append(document.createTextNode("Coût total estimatif : "));
+  cost.append(createTextElement("strong", "", `${formatFcfa(estimatedRecipeCost(recipe, servings))} FCFA`));
+  content.append(cost);
   content.append(createIngredientList("Ingrédients disponibles", available, true));
   content.append(createIngredientList("Ingrédients manquants", missing, false));
 
@@ -187,6 +247,7 @@ function scoreRecipe(recipe, chosenIngredients) {
 }
 
 function searchRecipes() {
+  hasSearched = true;
   const chosenIngredients = [...ingredientPicker.querySelectorAll('.ingredient-chip[aria-pressed="true"]')]
     .map((chip) => chip.dataset.ingredient);
 
@@ -200,7 +261,7 @@ function searchRecipes() {
     return;
   }
 
-  const results = recipes
+  const ingredientMatches = recipes
     .map((recipe) => scoreRecipe(recipe, chosenIngredients))
     .filter((result) => result.available.length > 0)
     .sort((first, second) => (
@@ -208,45 +269,63 @@ function searchRecipes() {
       || second.available.length - first.available.length
       || first.recipe.name.localeCompare(second.recipe.name, "fr")
     ));
+  const budget = budgetInput.value === "" ? null : Number(budgetInput.value);
+  const results = ingredientMatches.filter((result) => (
+    budget === null || estimatedRecipeCost(result.recipe) <= budget
+  ));
 
   recipeGrid.replaceChildren(...results.map(createRecipeCard));
   emptyState.hidden = results.length > 0;
-  emptyState.querySelector("h3").textContent = "Aucune recette ne correspond";
-  emptyState.querySelector("p").textContent = "Essayez d'ajouter un autre ingrédient ou de modifier votre sélection.";
+  emptyState.querySelector("h3").textContent = ingredientMatches.length > 0
+    ? "Aucune recette ne respecte ce budget"
+    : "Aucune recette ne correspond";
+  emptyState.querySelector("p").textContent = ingredientMatches.length > 0
+    ? "Augmentez votre budget ou choisissez un autre nombre de personnes."
+    : "Essayez d'ajouter un autre ingrédient ou de modifier votre sélection.";
   recipeCount.textContent = results.length > 0
-    ? `${results.length} recette${results.length > 1 ? "s" : ""} classée${results.length > 1 ? "s" : ""} selon le nombre d'ingrédients disponibles.`
-    : "Aucune recette ne contient les ingrédients sélectionnés.";
+    ? `${results.length} recette${results.length > 1 ? "s" : ""} compatible${results.length > 1 ? "s" : ""} avec votre sélection${budget !== null ? ` et votre budget de ${formatFcfa(budget)} FCFA` : ""}.`
+    : ingredientMatches.length > 0
+      ? `Aucune recette estimée à ${formatFcfa(budget)} FCFA ou moins pour ${selectedServings()} personne${selectedServings() > 1 ? "s" : ""}.`
+      : "Aucune recette ne contient les ingrédients sélectionnés.";
   popularTitle.textContent = "Recettes adaptées à vos ingrédients";
 }
 
 function showPopularRecipes() {
+  hasSearched = false;
   recipeGrid.replaceChildren(...initialRecipeCards);
   emptyState.hidden = true;
   recipeCount.textContent = "Nos idées simples pour les repas de tous les jours.";
   popularTitle.textContent = "Recettes populaires";
 }
 
-function showRecipe(recipeId) {
+function renderRecipeDetails(recipeId) {
   const recipe = recipes.find((item) => item.id === recipeId);
   const popularRecipe = popularRecipeDetails[recipeId];
   if (!recipe && !popularRecipe) return;
 
+  const details = recipe || popularRecipe;
+  const servings = selectedServings();
   document.querySelector("#dialog-title").textContent = recipe ? recipe.name : popularRecipe.title;
   document.querySelector("#dialog-servings").textContent = recipe
-    ? `Pour ${recipe.servings} personnes · ${recipe.durationMinutes} minutes · ${recipe.category}`
-    : popularRecipe.servings;
+    ? `Pour ${servings} personnes · ${recipe.durationMinutes} minutes · ${recipe.category}`
+    : `Pour ${servings} personnes · ${popularRecipe.durationMinutes} minutes · ${popularRecipe.difficulty}`;
   const ingredientList = document.querySelector("#dialog-ingredients");
   const stepsList = document.querySelector("#dialog-steps");
-  const ingredients = recipe
-    ? recipe.ingredients.map((ingredient) => `${ingredient.quantity} ${ingredient.unit} ${ingredient.name}`)
-    : popularRecipe.ingredients;
-  const steps = recipe ? recipe.steps : popularRecipe.steps;
-  ingredientList.replaceChildren(...ingredients.map((ingredient) => {
-    const listItem = document.createElement("li");
-    listItem.textContent = ingredient;
-    return listItem;
+  ingredientList.replaceChildren(...details.ingredients.map((ingredient) => {
+    const scaledQuantity = ingredient.quantity * (servings / details.servings);
+    return createTextElement(
+      "li",
+      "",
+      `${formatQuantity(scaledQuantity)} ${ingredient.unit} ${ingredient.name}`
+    );
   }));
-  stepsList.replaceChildren(...steps.map((step) => createTextElement("li", "", step)));
+  stepsList.replaceChildren(...details.steps.map((step) => createTextElement("li", "", step)));
+}
+
+function showRecipe(recipeId) {
+  if (!recipes.some((item) => item.id === recipeId) && !popularRecipeDetails[recipeId]) return;
+  currentDialogRecipeId = recipeId;
+  renderRecipeDetails(recipeId);
   recipeDialog.showModal();
 }
 
@@ -259,7 +338,14 @@ async function loadRecipes() {
 
     const data = await response.json();
     if (!Array.isArray(data) || data.some((recipe) => (
-      !recipe.id || !recipe.name || !Array.isArray(recipe.ingredients) || recipe.ingredients.length === 0
+      !recipe.id
+      || !recipe.name
+      || !Number.isFinite(recipe.servings)
+      || recipe.servings <= 0
+      || !Number.isFinite(recipe.estimatedCostFcfa)
+      || recipe.estimatedCostFcfa < 0
+      || !Array.isArray(recipe.ingredients)
+      || recipe.ingredients.length === 0
     ))) {
       throw new Error("Le fichier recipes.json n'a pas le format attendu.");
     }
@@ -303,16 +389,26 @@ document.querySelector("#reset-search").addEventListener("click", () => {
     if (chip.classList.contains("custom-chip")) chip.remove();
     else chip.setAttribute("aria-pressed", "false");
   });
-  document.querySelector("#people-count").value = "2";
-  document.querySelector("#budget").value = "0";
+  peopleSelect.value = "2";
+  budgetInput.value = "";
   updateIngredientStatus();
   showPopularRecipes();
 });
+function updateSearchOptions() {
+  if (hasSearched) searchRecipes();
+  if (recipeDialog.open && currentDialogRecipeId) renderRecipeDetails(currentDialogRecipeId);
+}
+
+peopleSelect.addEventListener("change", updateSearchOptions);
+budgetInput.addEventListener("input", updateSearchOptions);
 recipeGrid.addEventListener("click", (event) => {
   const button = event.target.closest("[data-open-recipe]");
   if (button) showRecipe(button.dataset.openRecipe);
 });
 document.querySelector("#close-dialog").addEventListener("click", () => recipeDialog.close());
+recipeDialog.addEventListener("close", () => {
+  currentDialogRecipeId = null;
+});
 recipeDialog.addEventListener("click", (event) => {
   if (event.target === recipeDialog) recipeDialog.close();
 });

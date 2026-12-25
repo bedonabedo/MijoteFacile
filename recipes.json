@@ -13,6 +13,7 @@
     ],
     "servings": 4,
     "durationMinutes": 90,
+    "estimatedCostFcfa": 6000,
     "steps": [
       "Faites cuire les feuilles de manioc dans une grande casserole d'eau pendant environ 45 minutes.",
       "Ajoutez le poulet, l'oignon émincé, l'ail et le sel, puis laissez mijoter jusqu'à ce que le poulet soit tendre.",
@@ -35,6 +36,7 @@
     ],
     "servings": 4,
     "durationMinutes": 75,
+    "estimatedCostFcfa": 7500,
     "steps": [
       "Découpez le poulet et faites-le dorer dans une marmite avec l'huile.",
       "Ajoutez l'oignon et l'ail hachés, puis les tomates coupées en dés. Faites cuire 10 minutes.",
@@ -57,6 +59,7 @@
     ],
     "servings": 4,
     "durationMinutes": 55,
+    "estimatedCostFcfa": 8000,
     "steps": [
       "Nettoyez le poisson et coupez-le en portions. Émincez les légumes.",
       "Déposez le poisson et les légumes au centre de feuilles de bananier assouplies à la chaleur.",
@@ -78,6 +81,7 @@
     ],
     "servings": 4,
     "durationMinutes": 60,
+    "estimatedCostFcfa": 6500,
     "steps": [
       "Lavez soigneusement les feuilles de fumbwa et faites-les cuire dans une casserole avec un peu d'eau pendant 20 minutes.",
       "Ajoutez l'oignon émincé et le poisson fumé préalablement rincé.",
@@ -99,6 +103,7 @@
     ],
     "servings": 4,
     "durationMinutes": 85,
+    "estimatedCostFcfa": 6000,
     "steps": [
       "Faites dessaler le poisson dans plusieurs eaux, puis coupez-le en morceaux.",
       "Faites cuire les feuilles de manioc dans une casserole avec de l'eau pendant 45 minutes.",
@@ -121,6 +126,7 @@
     ],
     "servings": 4,
     "durationMinutes": 50,
+    "estimatedCostFcfa": 3500,
     "steps": [
       "Mixez les tomates et le poivron. Faites revenir l'oignon émincé dans l'huile.",
       "Ajoutez le concentré de tomate et le mélange de tomates, puis laissez réduire 15 minutes.",
@@ -143,6 +149,7 @@
     ],
     "servings": 4,
     "durationMinutes": 45,
+    "estimatedCostFcfa": 8500,
     "steps": [
       "Nettoyez les tilapias et pratiquez quelques entailles sur chaque côté.",
       "Écrasez l'ail, le gingembre et le piment. Mélangez avec le jus de citron, l'huile et le sel.",
@@ -164,6 +171,7 @@
     ],
     "servings": 4,
     "durationMinutes": 75,
+    "estimatedCostFcfa": 3000,
     "steps": [
       "Faites tremper les haricots si possible, puis faites-les cuire dans une grande quantité d'eau jusqu'à ce qu'ils soient tendres.",
       "Faites revenir l'oignon dans l'huile de palme, ajoutez les tomates hachées et laissez cuire 10 minutes.",
@@ -185,6 +193,7 @@
     ],
     "servings": 4,
     "durationMinutes": 80,
+    "estimatedCostFcfa": 6000,
     "steps": [
       "Rincez les feuilles de manioc et faites-les cuire dans une marmite avec de l'eau pendant 45 minutes.",
       "Rincez le poisson fumé, retirez les arêtes et ajoutez-le aux feuilles.",
@@ -207,6 +216,7 @@
     ],
     "servings": 4,
     "durationMinutes": 65,
+    "estimatedCostFcfa": 5500,
     "steps": [
       "Faites dorer les morceaux de poulet dans une marmite, puis ajoutez l'oignon émincé.",
       "Ajoutez les tomates hachées, la patate douce en cubes et le bouillon. Faites mijoter 25 minutes.",
@@ -229,6 +239,7 @@
     ],
     "servings": 4,
     "durationMinutes": 75,
+    "estimatedCostFcfa": 7000,
     "steps": [
       "Mélangez le jus de citron, la moutarde et le sel. Enrobez le poulet et laissez mariner avec les oignons émincés pendant au moins 30 minutes.",
       "Retirez le poulet et faites-le dorer dans une marmite avec l'huile.",
@@ -251,6 +262,7 @@
     ],
     "servings": 4,
     "durationMinutes": 90,
+    "estimatedCostFcfa": 7500,
     "steps": [
       "Coupez le bœuf en cubes et faites-le dorer dans une marmite.",
       "Ajoutez l'oignon émincé et les tomates hachées, puis faites cuire quelques minutes.",
@@ -273,6 +285,7 @@
     ],
     "servings": 4,
     "durationMinutes": 60,
+    "estimatedCostFcfa": 8000,
     "steps": [
       "Lavez les feuilles de ndolé et faites-les blanchir quelques minutes dans de l'eau bouillante, puis égouttez-les.",
       "Faites revenir l'oignon et l'ail hachés dans l'huile.",
@@ -294,6 +307,7 @@
     ],
     "servings": 4,
     "durationMinutes": 35,
+    "estimatedCostFcfa": 3000,
     "steps": [
       "Épluchez les bananes plantain et coupez-les en rondelles ou en biais.",
       "Faites chauffer l'huile et faites frire les morceaux par petites quantités jusqu'à ce qu'ils soient dorés. Égouttez-les.",
@@ -316,6 +330,7 @@
     ],
     "servings": 4,
     "durationMinutes": 45,
+    "estimatedCostFcfa": 6500,
     "steps": [
       "Nettoyez le poisson et coupez les gombos en fines rondelles.",
       "Faites revenir l'oignon émincé dans l'huile de palme, puis ajoutez les tomates hachées.",
@@ -338,6 +353,7 @@
     ],
     "servings": 4,
     "durationMinutes": 45,
+    "estimatedCostFcfa": 4500,
     "steps": [
       "Coupez les carottes et la courgette en morceaux. Faites-les revenir dans une casserole avec le cumin.",
       "Ajoutez les tomates hachées, les pois chiches et le bouillon. Laissez mijoter jusqu'à ce que les légumes soient tendres.",
@@ -360,6 +376,7 @@
     ],
     "servings": 4,
     "durationMinutes": 45,
+    "estimatedCostFcfa": 6500,
     "steps": [
       "Coupez le poulet en morceaux et émincez l'oignon.",
       "Faites revenir l'oignon dans l'huile, ajoutez le curry et le poulet, puis faites dorer.",
@@ -382,6 +399,7 @@
     ],
     "servings": 3,
     "durationMinutes": 20,
+    "estimatedCostFcfa": 2500,
     "steps": [
       "Émincez l'oignon et coupez le poivron et la tomate en petits dés.",
       "Faites revenir les légumes dans une poêle avec l'huile jusqu'à ce qu'ils soient tendres.",
@@ -404,6 +422,7 @@
     ],
     "servings": 4,
     "durationMinutes": 70,
+    "estimatedCostFcfa": 6000,
     "steps": [
       "Délayez la pulpe de noix de palme dans l'eau chaude et filtrez pour obtenir le jus de cuisson.",
       "Versez ce jus dans une marmite et faites-le réduire à feu moyen en remuant de temps en temps.",
@@ -426,6 +445,7 @@
     ],
     "servings": 4,
     "durationMinutes": 40,
+    "estimatedCostFcfa": 7000,
     "steps": [
       "Faites cuire les spaghetti dans une grande casserole d'eau bouillante salée.",
       "Faites revenir l'oignon et l'ail hachés dans l'huile, puis ajoutez le bœuf haché.",

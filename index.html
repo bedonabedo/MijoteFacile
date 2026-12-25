@@ -105,16 +105,11 @@
               <div class="select-field">
                 <label class="field-label" for="budget">Budget maximum total</label>
                 <div class="select-wrap"><span class="currency" aria-hidden="true">F</span>
-                  <select id="budget" name="budget">
-                    <option value="0">Sans limite</option>
-                    <option value="3000">3 000 FCFA</option>
-                    <option value="5000">5 000 FCFA</option>
-                    <option value="10000">10 000 FCFA</option>
-                    <option value="15000">15 000 FCFA</option>
-                  </select>
+                  <input id="budget" name="budget" type="number" min="0" step="500" inputmode="numeric" placeholder="Sans limite" aria-describedby="budget-note">
                 </div>
               </div>
             </div>
+            <p class="budget-note" id="budget-note">Coûts estimatifs non vérifiés : les prix varient selon les marchés.</p>
             <button class="primary-button" type="submit">Trouver mes recettes <span aria-hidden="true">→</span></button>
             <p class="form-status" id="ingredient-status" role="status" aria-live="polite">Aucun ingrédient sélectionné pour le moment.</p>
           </form>

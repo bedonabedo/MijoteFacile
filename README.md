@@ -4,16 +4,18 @@
 
 Plateforme en français pour trouver des idées de repas selon les ingrédients disponibles, le budget et le nombre de personnes.
 
-## Étape 3C — Recherche de recettes
+## Étape 3D — Portions et budget
 
-La page d'accueil responsive comprend une navigation, une illustration culinaire, un sélecteur d'ingrédients et des cartes de recettes. La recherche charge les 20 recettes locales depuis `recipes.json`, calcule la compatibilité selon la proportion d'ingrédients requis disponibles, puis classe les résultats du meilleur score au plus faible. Chaque résultat indique les ingrédients disponibles et manquants. Les noms sont comparés sans tenir compte des majuscules, accents et espaces superflus, avec prise en charge des formes singulier/pluriel simples.
+La recherche charge les 20 recettes locales depuis `recipes.json`, calcule et classe leur compatibilité, puis affiche les ingrédients disponibles et manquants. Le nombre de personnes adapte les quantités dans le détail de chaque recette. Un budget maximum facultatif filtre les recettes selon leur coût total estimatif pour le nombre de personnes choisi.
+
+Les champs `estimatedCostFcfa` de `recipes.json` sont des estimations indicatives non vérifiées, calculées pour le nombre de portions de base indiqué par la recette. Le coût affiché est ajusté proportionnellement au nombre de personnes. Les prix réels varient selon les marchés et les saisons; ces montants ne sont pas des prix vérifiés.
 
 ## Structure du projet
 
 - `index.html` : contenu de la page, navigation et formulaire de recherche.
 - `css/style.css` : identité visuelle et adaptations téléphone, tablette et ordinateur.
-- `js/app.js` : chargement local des recettes, calcul de compatibilité et affichage des résultats.
-- `recipes.json` : base locale de 20 recettes avec ingrédients et étapes.
+- `js/app.js` : chargement local des recettes, recherche, calcul des portions et filtre de budget.
+- `recipes.json` : base locale de 20 recettes avec ingrédients, étapes et estimations de coût.
 - `.gitignore` : fichiers locaux à ne pas versionner.
 
 ## Technologies et coûts
@@ -26,4 +28,4 @@ Comme le navigateur protège le chargement du fichier JSON, lancer un petit serv
 
 ## État du projet
 
-La recherche par ingrédients fonctionne sur les 20 recettes de démonstration. La gestion du budget et les favoris ne sont pas encore implémentés. Le site n'est pas publié.
+La recherche, l'ajustement des portions et le filtre de budget fonctionnent sur les 20 recettes. Les coûts sont indicatifs et non vérifiés. Les favoris ne sont pas encore implémentés. Le site n'est pas publié.
