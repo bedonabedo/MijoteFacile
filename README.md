@@ -4,15 +4,16 @@
 
 Plateforme en français pour trouver des idées de repas selon les ingrédients disponibles, le budget et le nombre de personnes.
 
-## Étape 2 — Interface principale
+## Étape 3C — Recherche de recettes
 
-La page d'accueil responsive comprend une navigation, une illustration culinaire, un sélecteur d'ingrédients, le nombre de personnes, un budget maximum en FCFA, des cartes de recettes de démonstration et une fenêtre de détails pour chaque recette. La recherche filtre ces exemples localement dans le navigateur.
+La page d'accueil responsive comprend une navigation, une illustration culinaire, un sélecteur d'ingrédients et des cartes de recettes. La recherche charge les 20 recettes locales depuis `recipes.json`, calcule la compatibilité selon la proportion d'ingrédients requis disponibles, puis classe les résultats du meilleur score au plus faible. Chaque résultat indique les ingrédients disponibles et manquants. Les noms sont comparés sans tenir compte des majuscules, accents et espaces superflus, avec prise en charge des formes singulier/pluriel simples.
 
 ## Structure du projet
 
-- `index.html` : contenu de la page, navigation et recettes de démonstration.
+- `index.html` : contenu de la page, navigation et formulaire de recherche.
 - `css/style.css` : identité visuelle et adaptations téléphone, tablette et ordinateur.
-- `js/app.js` : sélection d'ingrédients, filtres de démonstration et détails des recettes.
+- `js/app.js` : chargement local des recettes, calcul de compatibilité et affichage des résultats.
+- `recipes.json` : base locale de 20 recettes avec ingrédients et étapes.
 - `.gitignore` : fichiers locaux à ne pas versionner.
 
 ## Technologies et coûts
@@ -21,8 +22,8 @@ HTML, CSS et JavaScript natifs. Aucune dépendance, clé API ou service payant n
 
 ## Démarrer en local
 
-Ouvrir `index.html` dans un navigateur. Aucun outil de compilation n'est nécessaire.
+Comme le navigateur protège le chargement du fichier JSON, lancer un petit serveur local depuis le dossier du projet, par exemple avec `python3 -m http.server 8000`, puis ouvrir `http://localhost:8000`. Aucun outil de compilation, dépendance ou service distant n'est nécessaire pour la recherche.
 
 ## État du projet
 
-Cette version est une interface avec quelques recettes d'exemple. Elle ne contient pas encore de base complète de recettes ni de système de favoris. Le site n'est pas publié.
+La recherche par ingrédients fonctionne sur les 20 recettes de démonstration. La gestion du budget et les favoris ne sont pas encore implémentés. Le site n'est pas publié.

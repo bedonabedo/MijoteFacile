@@ -4,14 +4,15 @@ const ingredientInput = document.querySelector("#ingredient-input");
 const ingredientPicker = document.querySelector("#ingredient-picker");
 const selectedIngredients = document.querySelector("#selected-ingredients");
 const ingredientStatus = document.querySelector("#ingredient-status");
-const peopleSelect = document.querySelector("#people-count");
-const budgetSelect = document.querySelector("#budget");
-const recipeCards = [...document.querySelectorAll(".recipe-card")];
+const recipeGrid = document.querySelector("#recipe-grid");
 const recipeCount = document.querySelector("#recipe-count");
+const popularTitle = document.querySelector("#popular-title");
 const emptyState = document.querySelector("#empty-state");
 const recipeDialog = document.querySelector("#recipe-dialog");
+const initialRecipeCards = [...recipeGrid.children];
+let recipes = [];
 
-const recipeDetails = {
+const popularRecipeDetails = {
   riz: {
     title: "Riz sauté aux légumes",
     servings: "Pour 4 personnes · 25 minutes · Facile",
@@ -39,7 +40,35 @@ const recipeDetails = {
 };
 
 function normalizeIngredient(value) {
-  return value.trim().toLocaleLowerCase("fr").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  return value
+    .trim()
+    .toLocaleLowerCase("fr")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/œ/g, "oe")
+    .replace(/æ/g, "ae")
+    .replace(/\s+/g, " ");
+}
+
+function ingredientKeys(value) {
+  const keys = new Set();
+  const variants = [value, ...[...value.matchAll(/\(([^)]+)\)/g)].map((match) => match[1])];
+
+  for (const variant of variants) {
+    const normalized = normalizeIngredient(variant);
+    if (!normalized) continue;
+
+    keys.add(normalized);
+    const singular = normalized.replace(/s$/, "");
+    if (singular !== normalized) keys.add(singular);
+  }
+
+  return keys;
+}
+
+function ingredientsMatch(first, second) {
+  const firstKeys = ingredientKeys(first);
+  return [...ingredientKeys(second)].some((key) => firstKeys.has(key));
 }
 
 function updateIngredientStatus() {
@@ -50,15 +79,14 @@ function updateIngredientStatus() {
 }
 
 function addIngredient(value) {
-  const label = value.trim();
+  const label = value.trim().replace(/\s+/g, " ");
   if (!label) {
     ingredientInput.focus();
     return;
   }
 
-  const normalized = normalizeIngredient(label);
   const existingChip = [...ingredientPicker.querySelectorAll(".ingredient-chip")]
-    .find((chip) => normalizeIngredient(chip.dataset.ingredient) === normalized);
+    .find((chip) => ingredientsMatch(chip.dataset.ingredient, label));
 
   if (existingChip) {
     existingChip.setAttribute("aria-pressed", "true");
@@ -77,54 +105,169 @@ function addIngredient(value) {
   ingredientInput.focus();
 }
 
-function showAllRecipes() {
-  recipeCards.forEach((card) => { card.hidden = false; });
-  emptyState.hidden = true;
-  recipeCount.textContent = "Nos idées simples pour les repas de tous les jours.";
+function createTextElement(tagName, className, text) {
+  const element = document.createElement(tagName);
+  if (className) element.className = className;
+  element.textContent = text;
+  return element;
+}
+
+function createIngredientList(title, ingredients, available) {
+  const section = document.createElement("section");
+  section.className = `match-list ${available ? "available-list" : "missing-list"}`;
+  section.append(createTextElement("h4", "match-list-title", title));
+
+  if (ingredients.length === 0) {
+    section.append(createTextElement(
+      "p",
+      "match-list-empty",
+      available ? "Aucun ingrédient disponible." : "Aucun ingrédient manquant."
+    ));
+    return section;
+  }
+
+  const list = document.createElement("ul");
+  for (const ingredient of ingredients) {
+    list.append(createTextElement("li", "match-ingredient", ingredient.name));
+  }
+  section.append(list);
+  return section;
+}
+
+function createRecipeCard(result) {
+  const { recipe, available, missing, percentage } = result;
+  const card = document.createElement("article");
+  card.className = "recipe-card result-card";
+
+  const photo = document.createElement("div");
+  photo.className = "recipe-photo result-photo";
+  photo.append(createTextElement("span", "result-illustration", "🍲"));
+  photo.append(createTextElement("span", "photo-tag", recipe.category));
+
+  const content = document.createElement("div");
+  content.className = "recipe-content";
+  content.append(createTextElement("p", "recipe-category", "Votre compatibilité"));
+  content.append(createTextElement("span", "compatibility-badge", `${percentage} %`));
+  content.append(createTextElement("h3", "", recipe.name));
+  content.append(createTextElement(
+    "p",
+    "result-meta",
+    `${recipe.durationMinutes} min · ${recipe.servings} personnes`
+  ));
+  content.append(createIngredientList("Ingrédients disponibles", available, true));
+  content.append(createIngredientList("Ingrédients manquants", missing, false));
+
+  const detailsButton = document.createElement("button");
+  detailsButton.className = "recipe-button";
+  detailsButton.type = "button";
+  detailsButton.dataset.openRecipe = recipe.id;
+  detailsButton.append(document.createTextNode("Voir la recette"));
+  detailsButton.append(createTextElement("span", "", "→"));
+  content.append(detailsButton);
+
+  card.append(photo, content);
+  return card;
+}
+
+function scoreRecipe(recipe, chosenIngredients) {
+  const available = [];
+  const missing = [];
+
+  for (const ingredient of recipe.ingredients) {
+    const isAvailable = chosenIngredients.some((chosen) => ingredientsMatch(chosen, ingredient.name));
+    (isAvailable ? available : missing).push(ingredient);
+  }
+
+  return {
+    recipe,
+    available,
+    missing,
+    percentage: Math.round((available.length / recipe.ingredients.length) * 100)
+  };
 }
 
 function searchRecipes() {
   const chosenIngredients = [...ingredientPicker.querySelectorAll('.ingredient-chip[aria-pressed="true"]')]
-    .map((chip) => normalizeIngredient(chip.dataset.ingredient));
-  const people = Number(peopleSelect.value);
-  const budget = Number(budgetSelect.value);
-  let visibleCount = 0;
+    .map((chip) => chip.dataset.ingredient);
 
-  recipeCards.forEach((card) => {
-    const recipeIngredients = card.dataset.ingredients.split(",").map(normalizeIngredient);
-    const matchesIngredients = chosenIngredients.length === 0
-      || chosenIngredients.some((ingredient) => recipeIngredients.includes(ingredient));
-    const matchesBudget = budget === 0 || Number(card.dataset.pricePerPerson) * people <= budget;
-    card.hidden = !(matchesIngredients && matchesBudget);
-    if (!card.hidden) visibleCount += 1;
-  });
+  if (chosenIngredients.length === 0) {
+    recipeGrid.replaceChildren();
+    emptyState.hidden = false;
+    emptyState.querySelector("h3").textContent = "Sélectionnez au moins un ingrédient";
+    emptyState.querySelector("p").textContent = "Choisissez une ou plusieurs étiquettes avant de lancer la recherche.";
+    recipeCount.textContent = "Ajoutez vos ingrédients pour comparer les recettes.";
+    popularTitle.textContent = "Recettes adaptées à vos ingrédients";
+    return;
+  }
 
-  emptyState.hidden = visibleCount > 0;
-  recipeCount.textContent = visibleCount === 0
-    ? "Aucun résultat pour cette combinaison."
-    : `${visibleCount} idée${visibleCount > 1 ? "s" : ""} trouvée${visibleCount > 1 ? "s" : ""} parmi nos recettes de démonstration.`;
-  document.querySelector("#popular-title").textContent = "Nos idées pour vous";
+  const results = recipes
+    .map((recipe) => scoreRecipe(recipe, chosenIngredients))
+    .filter((result) => result.available.length > 0)
+    .sort((first, second) => (
+      second.percentage - first.percentage
+      || second.available.length - first.available.length
+      || first.recipe.name.localeCompare(second.recipe.name, "fr")
+    ));
+
+  recipeGrid.replaceChildren(...results.map(createRecipeCard));
+  emptyState.hidden = results.length > 0;
+  emptyState.querySelector("h3").textContent = "Aucune recette ne correspond";
+  emptyState.querySelector("p").textContent = "Essayez d'ajouter un autre ingrédient ou de modifier votre sélection.";
+  recipeCount.textContent = results.length > 0
+    ? `${results.length} recette${results.length > 1 ? "s" : ""} classée${results.length > 1 ? "s" : ""} selon le nombre d'ingrédients disponibles.`
+    : "Aucune recette ne contient les ingrédients sélectionnés.";
+  popularTitle.textContent = "Recettes adaptées à vos ingrédients";
+}
+
+function showPopularRecipes() {
+  recipeGrid.replaceChildren(...initialRecipeCards);
+  emptyState.hidden = true;
+  recipeCount.textContent = "Nos idées simples pour les repas de tous les jours.";
+  popularTitle.textContent = "Recettes populaires";
 }
 
 function showRecipe(recipeId) {
-  const recipe = recipeDetails[recipeId];
-  if (!recipe) return;
+  const recipe = recipes.find((item) => item.id === recipeId);
+  const popularRecipe = popularRecipeDetails[recipeId];
+  if (!recipe && !popularRecipe) return;
 
-  document.querySelector("#dialog-title").textContent = recipe.title;
-  document.querySelector("#dialog-servings").textContent = recipe.servings;
+  document.querySelector("#dialog-title").textContent = recipe ? recipe.name : popularRecipe.title;
+  document.querySelector("#dialog-servings").textContent = recipe
+    ? `Pour ${recipe.servings} personnes · ${recipe.durationMinutes} minutes · ${recipe.category}`
+    : popularRecipe.servings;
   const ingredientList = document.querySelector("#dialog-ingredients");
   const stepsList = document.querySelector("#dialog-steps");
-  ingredientList.replaceChildren(...recipe.ingredients.map((item) => {
+  const ingredients = recipe
+    ? recipe.ingredients.map((ingredient) => `${ingredient.quantity} ${ingredient.unit} ${ingredient.name}`)
+    : popularRecipe.ingredients;
+  const steps = recipe ? recipe.steps : popularRecipe.steps;
+  ingredientList.replaceChildren(...ingredients.map((ingredient) => {
     const listItem = document.createElement("li");
-    listItem.textContent = item;
+    listItem.textContent = ingredient;
     return listItem;
   }));
-  stepsList.replaceChildren(...recipe.steps.map((step) => {
-    const listItem = document.createElement("li");
-    listItem.textContent = step;
-    return listItem;
-  }));
+  stepsList.replaceChildren(...steps.map((step) => createTextElement("li", "", step)));
   recipeDialog.showModal();
+}
+
+async function loadRecipes() {
+  try {
+    const response = await fetch("recipes.json");
+    if (!response.ok) {
+      throw new Error(`Chargement des recettes impossible (HTTP ${response.status}).`);
+    }
+
+    const data = await response.json();
+    if (!Array.isArray(data) || data.some((recipe) => (
+      !recipe.id || !recipe.name || !Array.isArray(recipe.ingredients) || recipe.ingredients.length === 0
+    ))) {
+      throw new Error("Le fichier recipes.json n'a pas le format attendu.");
+    }
+    recipes = data;
+  } catch (error) {
+    ingredientStatus.textContent = "Les recettes n'ont pas pu être chargées. Rechargez la page pour réessayer.";
+    console.error("Chargement de recipes.json échoué :", error);
+  }
 }
 
 if (yearElement) {
@@ -160,13 +303,12 @@ document.querySelector("#reset-search").addEventListener("click", () => {
     if (chip.classList.contains("custom-chip")) chip.remove();
     else chip.setAttribute("aria-pressed", "false");
   });
-  peopleSelect.value = "2";
-  budgetSelect.value = "0";
-  document.querySelector("#popular-title").textContent = "Recettes populaires";
+  document.querySelector("#people-count").value = "2";
+  document.querySelector("#budget").value = "0";
   updateIngredientStatus();
-  showAllRecipes();
+  showPopularRecipes();
 });
-document.querySelector("#recipe-grid").addEventListener("click", (event) => {
+recipeGrid.addEventListener("click", (event) => {
   const button = event.target.closest("[data-open-recipe]");
   if (button) showRecipe(button.dataset.openRecipe);
 });
@@ -174,3 +316,5 @@ document.querySelector("#close-dialog").addEventListener("click", () => recipeDi
 recipeDialog.addEventListener("click", (event) => {
   if (event.target === recipeDialog) recipeDialog.close();
 });
+
+loadRecipes();
