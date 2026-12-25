@@ -1,0 +1,217 @@
+[
+  {
+    "id": "pondu-poulet",
+    "name": "Pondu au poulet",
+    "category": "Congolaise",
+    "ingredients": [
+      { "name": "feuilles de manioc pilées", "quantity": 800, "unit": "g" },
+      { "name": "poulet", "quantity": 500, "unit": "g" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "huile de palme", "quantity": 120, "unit": "ml" },
+      { "name": "ail", "quantity": 2, "unit": "gousses" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 90,
+    "steps": [
+      "Faites cuire les feuilles de manioc dans une grande casserole d'eau pendant environ 45 minutes.",
+      "Ajoutez le poulet, l'oignon émincé, l'ail et le sel, puis laissez mijoter jusqu'à ce que le poulet soit tendre.",
+      "Versez l'huile de palme et poursuivez la cuisson à feu doux pendant 20 minutes en remuant régulièrement.",
+      "Servez chaud avec du riz ou du chikwangue."
+    ]
+  },
+  {
+    "id": "poulet-moambe",
+    "name": "Poulet à la moambe",
+    "category": "Congolaise",
+    "ingredients": [
+      { "name": "poulet", "quantity": 1, "unit": "kg" },
+      { "name": "pâte d'arachide", "quantity": 250, "unit": "g" },
+      { "name": "tomates", "quantity": 3, "unit": "pièces" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "ail", "quantity": 2, "unit": "gousses" },
+      { "name": "huile", "quantity": 2, "unit": "c. à soupe" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 75,
+    "steps": [
+      "Découpez le poulet et faites-le dorer dans une marmite avec l'huile.",
+      "Ajoutez l'oignon et l'ail hachés, puis les tomates coupées en dés. Faites cuire 10 minutes.",
+      "Délayez la pâte d'arachide dans un peu d'eau chaude, puis incorporez-la au poulet.",
+      "Couvrez et laissez mijoter à feu doux jusqu'à ce que le poulet soit cuit et la sauce onctueuse. Salez et servez avec du riz."
+    ]
+  },
+  {
+    "id": "liboke-poisson",
+    "name": "Liboke de poisson",
+    "category": "Congolaise",
+    "ingredients": [
+      { "name": "poisson frais", "quantity": 800, "unit": "g" },
+      { "name": "tomates", "quantity": 2, "unit": "pièces" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "poivron", "quantity": 1, "unit": "pièce" },
+      { "name": "piment", "quantity": 1, "unit": "pièce" },
+      { "name": "feuilles de bananier", "quantity": 4, "unit": "pièces" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 55,
+    "steps": [
+      "Nettoyez le poisson et coupez-le en portions. Émincez les légumes.",
+      "Déposez le poisson et les légumes au centre de feuilles de bananier assouplies à la chaleur.",
+      "Salez, ajoutez le piment selon votre goût et repliez les feuilles pour former des papillotes.",
+      "Faites cuire à la vapeur ou sur des braises couvertes pendant 35 à 40 minutes."
+    ]
+  },
+  {
+    "id": "fumbwa-aux-arachides",
+    "name": "Fumbwa aux arachides",
+    "category": "Congolaise",
+    "ingredients": [
+      { "name": "feuilles de fumbwa", "quantity": 700, "unit": "g" },
+      { "name": "pâte d'arachide", "quantity": 200, "unit": "g" },
+      { "name": "poisson fumé", "quantity": 250, "unit": "g" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "huile de palme", "quantity": 80, "unit": "ml" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 60,
+    "steps": [
+      "Lavez soigneusement les feuilles de fumbwa et faites-les cuire dans une casserole avec un peu d'eau pendant 20 minutes.",
+      "Ajoutez l'oignon émincé et le poisson fumé préalablement rincé.",
+      "Délayez la pâte d'arachide avec un peu d'eau, versez-la dans la casserole et mélangez.",
+      "Ajoutez l'huile de palme et le sel, puis laissez mijoter à feu doux jusqu'à ce que les feuilles soient tendres."
+    ]
+  },
+  {
+    "id": "makayabu-pondu",
+    "name": "Makayabu au pondu",
+    "category": "Congolaise",
+    "ingredients": [
+      { "name": "poisson salé", "quantity": 500, "unit": "g" },
+      { "name": "feuilles de manioc pilées", "quantity": 700, "unit": "g" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "huile de palme", "quantity": 100, "unit": "ml" },
+      { "name": "ail", "quantity": 2, "unit": "gousses" },
+      { "name": "piment", "quantity": 1, "unit": "pièce" }
+    ],
+    "servings": 4,
+    "durationMinutes": 85,
+    "steps": [
+      "Faites dessaler le poisson dans plusieurs eaux, puis coupez-le en morceaux.",
+      "Faites cuire les feuilles de manioc dans une casserole avec de l'eau pendant 45 minutes.",
+      "Ajoutez le poisson, l'oignon et l'ail hachés, puis laissez cuire jusqu'à ce que le poisson soit tendre.",
+      "Incorporez l'huile de palme et le piment. Laissez mijoter 15 minutes et servez chaud."
+    ]
+  },
+  {
+    "id": "riz-jollof",
+    "name": "Riz jollof",
+    "category": "Ouest-africaine",
+    "ingredients": [
+      { "name": "riz", "quantity": 300, "unit": "g" },
+      { "name": "tomates", "quantity": 4, "unit": "pièces" },
+      { "name": "poivron rouge", "quantity": 1, "unit": "pièce" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "concentré de tomate", "quantity": 2, "unit": "c. à soupe" },
+      { "name": "huile", "quantity": 3, "unit": "c. à soupe" },
+      { "name": "bouillon", "quantity": 600, "unit": "ml" }
+    ],
+    "servings": 4,
+    "durationMinutes": 50,
+    "steps": [
+      "Mixez les tomates et le poivron. Faites revenir l'oignon émincé dans l'huile.",
+      "Ajoutez le concentré de tomate et le mélange de tomates, puis laissez réduire 15 minutes.",
+      "Rincez le riz, ajoutez-le à la sauce avec le bouillon et mélangez.",
+      "Couvrez et faites cuire à feu doux jusqu'à absorption du liquide et cuisson du riz."
+    ]
+  },
+  {
+    "id": "tilapia-braise",
+    "name": "Tilapia braisé aux épices",
+    "category": "Congolaise",
+    "ingredients": [
+      { "name": "tilapia", "quantity": 2, "unit": "poissons" },
+      { "name": "citron", "quantity": 1, "unit": "pièce" },
+      { "name": "ail", "quantity": 3, "unit": "gousses" },
+      { "name": "gingembre", "quantity": 15, "unit": "g" },
+      { "name": "piment", "quantity": 1, "unit": "pièce" },
+      { "name": "huile", "quantity": 2, "unit": "c. à soupe" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 45,
+    "steps": [
+      "Nettoyez les tilapias et pratiquez quelques entailles sur chaque côté.",
+      "Écrasez l'ail, le gingembre et le piment. Mélangez avec le jus de citron, l'huile et le sel.",
+      "Frottez les poissons avec cette marinade et laissez reposer 20 minutes.",
+      "Faites griller au four ou sur des braises en retournant à mi-cuisson."
+    ]
+  },
+  {
+    "id": "haricots-banane-plantain",
+    "name": "Haricots rouges et bananes plantain",
+    "category": "Congolaise",
+    "ingredients": [
+      { "name": "haricots rouges secs", "quantity": 300, "unit": "g" },
+      { "name": "bananes plantain", "quantity": 2, "unit": "pièces" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "tomate", "quantity": 2, "unit": "pièces" },
+      { "name": "huile de palme", "quantity": 60, "unit": "ml" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 75,
+    "steps": [
+      "Faites tremper les haricots si possible, puis faites-les cuire dans une grande quantité d'eau jusqu'à ce qu'ils soient tendres.",
+      "Faites revenir l'oignon dans l'huile de palme, ajoutez les tomates hachées et laissez cuire 10 minutes.",
+      "Ajoutez les haricots égouttés, salez et laissez mijoter 15 minutes.",
+      "Faites cuire les bananes plantain à l'eau ou à la vapeur, puis servez-les avec les haricots."
+    ]
+  },
+  {
+    "id": "saka-saka-poisson-fume",
+    "name": "Saka-saka au poisson fumé",
+    "category": "Congolaise",
+    "ingredients": [
+      { "name": "saka-saka (feuilles de manioc)", "quantity": 800, "unit": "g" },
+      { "name": "poisson fumé", "quantity": 300, "unit": "g" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "huile de palme", "quantity": 100, "unit": "ml" },
+      { "name": "ail", "quantity": 2, "unit": "gousses" },
+      { "name": "piment", "quantity": 1, "unit": "pièce" }
+    ],
+    "servings": 4,
+    "durationMinutes": 80,
+    "steps": [
+      "Rincez les feuilles de manioc et faites-les cuire dans une marmite avec de l'eau pendant 45 minutes.",
+      "Rincez le poisson fumé, retirez les arêtes et ajoutez-le aux feuilles.",
+      "Ajoutez l'oignon et l'ail hachés, puis laissez cuire 15 minutes.",
+      "Versez l'huile de palme et ajoutez le piment. Poursuivez la cuisson à feu doux jusqu'à ce que le mélange soit tendre."
+    ]
+  },
+  {
+    "id": "soupe-arachide-poulet",
+    "name": "Soupe d'arachide au poulet",
+    "category": "Afrique centrale",
+    "ingredients": [
+      { "name": "poulet", "quantity": 600, "unit": "g" },
+      { "name": "pâte d'arachide", "quantity": 180, "unit": "g" },
+      { "name": "tomates", "quantity": 3, "unit": "pièces" },
+      { "name": "oignon", "quantity": 1, "unit": "pièce" },
+      { "name": "patate douce", "quantity": 300, "unit": "g" },
+      { "name": "bouillon", "quantity": 800, "unit": "ml" },
+      { "name": "sel", "quantity": 1, "unit": "c. à café" }
+    ],
+    "servings": 4,
+    "durationMinutes": 65,
+    "steps": [
+      "Faites dorer les morceaux de poulet dans une marmite, puis ajoutez l'oignon émincé.",
+      "Ajoutez les tomates hachées, la patate douce en cubes et le bouillon. Faites mijoter 25 minutes.",
+      "Délayez la pâte d'arachide dans une louche de bouillon chaud et versez-la dans la marmite.",
+      "Laissez cuire à feu doux jusqu'à ce que le poulet et la patate douce soient tendres. Salez et servez."
+    ]
+  }
+]
